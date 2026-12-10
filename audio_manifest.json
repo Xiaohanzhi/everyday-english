@@ -287,7 +287,7 @@
   {
    "file": "assets/audio/u002_v10.mp3",
    "voice": "narrator",
-   "text": "spit",
+   "text": "spit (spat)",
    "src_text": "unit2 vocab spit"
   },
   {
@@ -2249,7 +2249,7 @@
   {
    "file": "assets/audio/u010_d1.mp3",
    "voice": "mom",
-   "text": "Eat your egg, Jenny. We'll be late for school.",
+   "text": "Eat your porridge, Jenny. We'll be late for school.",
    "src_text": "unit10 dialogue1"
   },
   {
@@ -2961,205 +2961,205 @@
    "src_text": "unit13 vocab turn"
   },
   {
-   "file": "u014_d1.mp3",
+   "file": "assets/audio/u014_d1.mp3",
    "voice": "clerk",
    "text": "Dad, why is the car moving by itself?",
    "src_text": "unit14 dialogue1"
   },
   {
-   "file": "u014_d2.mp3",
+   "file": "assets/audio/u014_d2.mp3",
    "voice": "mom",
    "text": "Because it's an automatic car. I just put it in D.",
    "src_text": "unit14 dialogue2"
   },
   {
-   "file": "u014_d3.mp3",
+   "file": "assets/audio/u014_d3.mp3",
    "voice": "clerk",
    "text": "Cool! Can I sit in the front seat?",
    "src_text": "unit14 dialogue3"
   },
   {
-   "file": "u014_d4.mp3",
+   "file": "assets/audio/u014_d4.mp3",
    "voice": "mom",
    "text": "Sure, if you wear your seat belt.",
    "src_text": "unit14 dialogue4"
   },
   {
-   "file": "u014_s1.mp3",
+   "file": "assets/audio/u014_s1.mp3",
    "voice": "narrator",
    "text": "Dad got into the car and started the engine.",
    "src_text": "unit14 step1"
   },
   {
-   "file": "u014_s2.mp3",
+   "file": "assets/audio/u014_s2.mp3",
    "voice": "narrator",
    "text": "He put the gearshift into D for Drive.",
    "src_text": "unit14 step2"
   },
   {
-   "file": "u014_s3.mp3",
+   "file": "assets/audio/u014_s3.mp3",
    "voice": "narrator",
    "text": "He let off the brake, and the car moved forward.",
    "src_text": "unit14 step3"
   },
   {
-   "file": "u014_s4.mp3",
+   "file": "assets/audio/u014_s4.mp3",
    "voice": "narrator",
    "text": "To go faster, he pressed the accelerator.",
    "src_text": "unit14 step4"
   },
   {
-   "file": "u014_s5.mp3",
+   "file": "assets/audio/u014_s5.mp3",
    "voice": "narrator",
    "text": "To slow down, he let up on the accelerator...",
    "src_text": "unit14 step5"
   },
   {
-   "file": "u014_s6.mp3",
+   "file": "assets/audio/u014_s6.mp3",
    "voice": "narrator",
    "text": "...and stepped on the brake.",
    "src_text": "unit14 step6"
   },
   {
-   "file": "u014_s7.mp3",
+   "file": "assets/audio/u014_s7.mp3",
    "voice": "narrator",
    "text": "When it got dark, he turned on the lights.",
    "src_text": "unit14 step7"
   },
   {
-   "file": "u014_s8.mp3",
+   "file": "assets/audio/u014_s8.mp3",
    "voice": "narrator",
    "text": "When it rained, he turned on the windshield wipers.",
    "src_text": "unit14 step8"
   },
   {
-   "file": "u014_s9.mp3",
+   "file": "assets/audio/u014_s9.mp3",
    "voice": "narrator",
    "text": "When he wanted to back up, he put the gearshift into R.",
    "src_text": "unit14 step9"
   },
   {
-   "file": "u014_v1.mp3",
+   "file": "assets/audio/u014_v1.mp3",
    "voice": "narrator",
    "text": "back up",
    "src_text": "unit14 vocab back up"
   },
   {
-   "file": "u014_v10.mp3",
+   "file": "assets/audio/u014_v10.mp3",
    "voice": "narrator",
    "text": "step on",
    "src_text": "unit14 vocab step on"
   },
   {
-   "file": "u014_v11.mp3",
+   "file": "assets/audio/u014_v11.mp3",
    "voice": "narrator",
    "text": "turn on",
    "src_text": "unit14 vocab turn on"
   },
   {
-   "file": "u014_v12.mp3",
+   "file": "assets/audio/u014_v12.mp3",
    "voice": "narrator",
    "text": "accelerator",
    "src_text": "unit14 vocab accelerator"
   },
   {
-   "file": "u014_v13.mp3",
+   "file": "assets/audio/u014_v13.mp3",
    "voice": "narrator",
    "text": "automatic car",
    "src_text": "unit14 vocab automatic car"
   },
   {
-   "file": "u014_v14.mp3",
+   "file": "assets/audio/u014_v14.mp3",
    "voice": "narrator",
    "text": "brake",
    "src_text": "unit14 vocab brake"
   },
   {
-   "file": "u014_v15.mp3",
+   "file": "assets/audio/u014_v15.mp3",
    "voice": "narrator",
    "text": "car",
    "src_text": "unit14 vocab car"
   },
   {
-   "file": "u014_v16.mp3",
+   "file": "assets/audio/u014_v16.mp3",
    "voice": "narrator",
    "text": "D (Drive)",
    "src_text": "unit14 vocab D (Drive)"
   },
   {
-   "file": "u014_v17.mp3",
+   "file": "assets/audio/u014_v17.mp3",
    "voice": "narrator",
    "text": "engine",
    "src_text": "unit14 vocab engine"
   },
   {
-   "file": "u014_v18.mp3",
+   "file": "assets/audio/u014_v18.mp3",
    "voice": "narrator",
    "text": "gearshift",
    "src_text": "unit14 vocab gearshift"
   },
   {
-   "file": "u014_v19.mp3",
+   "file": "assets/audio/u014_v19.mp3",
    "voice": "narrator",
    "text": "light",
    "src_text": "unit14 vocab light"
   },
   {
-   "file": "u014_v2.mp3",
+   "file": "assets/audio/u014_v2.mp3",
    "voice": "narrator",
    "text": "let off",
    "src_text": "unit14 vocab let off"
   },
   {
-   "file": "u014_v20.mp3",
+   "file": "assets/audio/u014_v20.mp3",
    "voice": "narrator",
    "text": "R (Reverse)",
    "src_text": "unit14 vocab R (Reverse)"
   },
   {
-   "file": "u014_v21.mp3",
+   "file": "assets/audio/u014_v21.mp3",
    "voice": "narrator",
    "text": "seat belt",
    "src_text": "unit14 vocab seat belt"
   },
   {
-   "file": "u014_v22.mp3",
+   "file": "assets/audio/u014_v22.mp3",
    "voice": "narrator",
    "text": "windshield wiper",
    "src_text": "unit14 vocab windshield wiper"
   },
   {
-   "file": "u014_v23.mp3",
+   "file": "assets/audio/u014_v23.mp3",
    "voice": "narrator",
    "text": "dark (adj.)",
    "src_text": "unit14 vocab dark (adj.)"
   },
   {
-   "file": "u014_v24.mp3",
+   "file": "assets/audio/u014_v24.mp3",
    "voice": "narrator",
    "text": "forward (adv.)",
    "src_text": "unit14 vocab forward (adv.)"
   },
   {
-   "file": "u014_v3.mp3",
+   "file": "assets/audio/u014_v3.mp3",
    "voice": "narrator",
    "text": "let up on",
    "src_text": "unit14 vocab let up on"
   },
   {
-   "file": "u014_v4.mp3",
+   "file": "assets/audio/u014_v4.mp3",
    "voice": "narrator",
    "text": "move",
    "src_text": "unit14 vocab move"
   },
   {
-   "file": "u014_v5.mp3",
+   "file": "assets/audio/u014_v5.mp3",
    "voice": "narrator",
    "text": "press",
    "src_text": "unit14 vocab press"
   },
   {
-   "file": "u014_v6.mp3",
+   "file": "assets/audio/u014_v6.mp3",
    "voice": "narrator",
    "text": "put (put) in",
    "src_text": "unit14 vocab put (put) in"
@@ -3177,7 +3177,7 @@
    "src_text": "unit14 vocab speed up"
   },
   {
-   "file": "u014_v9.mp3",
+   "file": "assets/audio/u014_v9.mp3",
    "voice": "narrator",
    "text": "start",
    "src_text": "unit14 vocab start"
@@ -4169,43 +4169,43 @@
   {
    "file": "assets/audio/u019_s1.mp3",
    "voice": "narrator",
-   "text": "I put on my helmet.",
+   "text": "I scanned the code and unlocked a shared bike.",
    "src_text": "unit19 step1"
   },
   {
    "file": "assets/audio/u019_s2.mp3",
    "voice": "narrator",
-   "text": "I held the handlebars...",
+   "text": "I put on my helmet.",
    "src_text": "unit19 step2"
   },
   {
    "file": "assets/audio/u019_s3.mp3",
    "voice": "narrator",
-   "text": "...and swung my leg over the bike.",
+   "text": "I held the handlebars...",
    "src_text": "unit19 step3"
   },
   {
    "file": "assets/audio/u019_s4.mp3",
    "voice": "narrator",
-   "text": "I started pedaling, and the bike moved.",
+   "text": "...and swung my leg over the bike.",
    "src_text": "unit19 step4"
   },
   {
    "file": "assets/audio/u019_s5.mp3",
    "voice": "narrator",
-   "text": "To go uphill, I shifted into a lower gear.",
+   "text": "I started pedaling, and the bike moved.",
    "src_text": "unit19 step5"
   },
   {
    "file": "assets/audio/u019_s6.mp3",
    "voice": "narrator",
-   "text": "To slow down, I squeezed the brakes.",
+   "text": "To go uphill, I shifted into a lower gear.",
    "src_text": "unit19 step6"
   },
   {
    "file": "assets/audio/u019_s7.mp3",
    "voice": "narrator",
-   "text": "I scanned the code and unlocked a shared bike.",
+   "text": "To slow down, I squeezed the brakes.",
    "src_text": "unit19 step7"
   },
   {
@@ -5187,7 +5187,7 @@
    "src_text": "unit24 vocab button"
   },
   {
-   "file": "u025_d1.mp3",
+   "file": "assets/audio/u025_d1.mp3",
    "voice": "girl",
    "text": "Pass the rice, please.",
    "src_text": "unit25 dialogue1"
@@ -5199,49 +5199,49 @@
    "src_text": "unit25 dialogue2 (家人)"
   },
   {
-   "file": "u025_d3.mp3",
+   "file": "assets/audio/u025_d3.mp3",
    "voice": "clerk",
    "text": "Nowhere special. I played with Tom.",
    "src_text": "unit25 dialogue3"
   },
   {
-   "file": "u025_d4.mp3",
+   "file": "assets/audio/u025_d4.mp3",
    "voice": "clerk",
    "text": "I'll have a bit more rice.",
    "src_text": "unit25 dialogue4"
   },
   {
-   "file": "u025_d5.mp3",
+   "file": "assets/audio/u025_d5.mp3",
    "voice": "clerk",
    "text": "Mmm. Watermelon!",
    "src_text": "unit25 dialogue5"
   },
   {
-   "file": "u025_d6.mp3",
+   "file": "assets/audio/u025_d6.mp3",
    "voice": "mom",
    "text": "Looks good. Have some more.",
    "src_text": "unit25 dialogue6"
   },
   {
-   "file": "u025_s1.mp3",
+   "file": "assets/audio/u025_s1.mp3",
    "voice": "narrator",
    "text": "Paul and Kate set the table. Everyone sat down at the round table.",
    "src_text": "unit25 step1"
   },
   {
-   "file": "u025_s2.mp3",
+   "file": "assets/audio/u025_s2.mp3",
    "voice": "narrator",
    "text": "They put some paper tissues on the table.",
    "src_text": "unit25 step2"
   },
   {
-   "file": "u025_s3.mp3",
+   "file": "assets/audio/u025_s3.mp3",
    "voice": "narrator",
    "text": "Everyone used chopsticks to pick up food from the shared dishes.",
    "src_text": "unit25 step3"
   },
   {
-   "file": "u025_s4.mp3",
+   "file": "assets/audio/u025_s4.mp3",
    "voice": "narrator",
    "text": "Paul passed the rice bowl to Kate.",
    "src_text": "unit25 step4"
@@ -5253,151 +5253,151 @@
    "src_text": "unit25 step5"
   },
   {
-   "file": "u025_s6.mp3",
+   "file": "assets/audio/u025_s6.mp3",
    "voice": "narrator",
    "text": "After the meal, they had some fruit.",
    "src_text": "unit25 step6"
   },
   {
-   "file": "u025_s7.mp3",
+   "file": "assets/audio/u025_s7.mp3",
    "voice": "narrator",
    "text": "Then they helped clear the table together.",
    "src_text": "unit25 step7"
   },
   {
-   "file": "u025_v1.mp3",
+   "file": "assets/audio/u025_v1.mp3",
    "voice": "narrator",
    "text": "clear (the table)",
    "src_text": "unit25 vocab clear (the table)"
   },
   {
-   "file": "u025_v10.mp3",
+   "file": "assets/audio/u025_v10.mp3",
    "voice": "narrator",
    "text": "talk",
    "src_text": "unit25 vocab talk"
   },
   {
-   "file": "u025_v11.mp3",
+   "file": "assets/audio/u025_v11.mp3",
    "voice": "narrator",
    "text": "use",
    "src_text": "unit25 vocab use"
   },
   {
-   "file": "u025_v12.mp3",
+   "file": "assets/audio/u025_v12.mp3",
    "voice": "narrator",
    "text": "chopsticks",
    "src_text": "unit25 vocab chopsticks"
   },
   {
-   "file": "u025_v13.mp3",
+   "file": "assets/audio/u025_v13.mp3",
    "voice": "narrator",
    "text": "dinner",
    "src_text": "unit25 vocab dinner"
   },
   {
-   "file": "u025_v14.mp3",
+   "file": "assets/audio/u025_v14.mp3",
    "voice": "narrator",
    "text": "food",
    "src_text": "unit25 vocab food"
   },
   {
-   "file": "u025_v15.mp3",
+   "file": "assets/audio/u025_v15.mp3",
    "voice": "narrator",
    "text": "fruit",
    "src_text": "unit25 vocab fruit"
   },
   {
-   "file": "u025_v16.mp3",
+   "file": "assets/audio/u025_v16.mp3",
    "voice": "narrator",
    "text": "plate",
    "src_text": "unit25 vocab plate"
   },
   {
-   "file": "u025_v17.mp3",
+   "file": "assets/audio/u025_v17.mp3",
    "voice": "narrator",
    "text": "rice",
    "src_text": "unit25 vocab rice"
   },
   {
-   "file": "u025_v18.mp3",
+   "file": "assets/audio/u025_v18.mp3",
    "voice": "narrator",
    "text": "round table",
    "src_text": "unit25 vocab round table"
   },
   {
-   "file": "u025_v19.mp3",
+   "file": "assets/audio/u025_v19.mp3",
    "voice": "narrator",
    "text": "shared dish",
    "src_text": "unit25 vocab shared dish"
   },
   {
-   "file": "u025_v2.mp3",
+   "file": "assets/audio/u025_v2.mp3",
    "voice": "narrator",
    "text": "eat / ate",
    "src_text": "unit25 vocab eat / ate"
   },
   {
-   "file": "u025_v20.mp3",
+   "file": "assets/audio/u025_v20.mp3",
    "voice": "narrator",
    "text": "table",
    "src_text": "unit25 vocab table"
   },
   {
-   "file": "u025_v21.mp3",
+   "file": "assets/audio/u025_v21.mp3",
    "voice": "narrator",
    "text": "tissue",
    "src_text": "unit25 vocab tissue"
   },
   {
-   "file": "u025_v22.mp3",
+   "file": "assets/audio/u025_v22.mp3",
    "voice": "narrator",
    "text": "watermelon",
    "src_text": "unit25 vocab watermelon"
   },
   {
-   "file": "u025_v23.mp3",
+   "file": "assets/audio/u025_v23.mp3",
    "voice": "narrator",
    "text": "together (adv.)",
    "src_text": "unit25 vocab together (adv.)"
   },
   {
-   "file": "u025_v3.mp3",
+   "file": "assets/audio/u025_v3.mp3",
    "voice": "narrator",
    "text": "have / had",
    "src_text": "unit25 vocab have / had"
   },
   {
-   "file": "u025_v4.mp3",
+   "file": "assets/audio/u025_v4.mp3",
    "voice": "narrator",
    "text": "help oneself",
    "src_text": "unit25 vocab help oneself"
   },
   {
-   "file": "u025_v5.mp3",
+   "file": "assets/audio/u025_v5.mp3",
    "voice": "narrator",
    "text": "pass",
    "src_text": "unit25 vocab pass"
   },
   {
-   "file": "u025_v6.mp3",
+   "file": "assets/audio/u025_v6.mp3",
    "voice": "narrator",
    "text": "pick up",
    "src_text": "unit25 vocab pick up"
   },
   {
-   "file": "u025_v7.mp3",
+   "file": "assets/audio/u025_v7.mp3",
    "voice": "narrator",
    "text": "put",
    "src_text": "unit25 vocab put"
   },
   {
-   "file": "u025_v8.mp3",
+   "file": "assets/audio/u025_v8.mp3",
    "voice": "narrator",
    "text": "set (a table)",
    "src_text": "unit25 vocab set (a table)"
   },
   {
-   "file": "u025_v9.mp3",
+   "file": "assets/audio/u025_v9.mp3",
    "voice": "narrator",
    "text": "sit down",
    "src_text": "unit25 vocab sit down"
@@ -8757,73 +8757,73 @@
    "src_text": "unit41 vocab wash"
   },
   {
-   "file": "u042_d1.mp3",
+   "file": "assets/audio/u042_d1.mp3",
    "voice": "clerk",
    "text": "Is the car fixed yet, Dad?",
    "src_text": "unit42 dialogue1"
   },
   {
-   "file": "u042_d2.mp3",
+   "file": "assets/audio/u042_d2.mp3",
    "voice": "mom",
    "text": "The mechanic says it will be ready tomorrow.",
    "src_text": "unit42 dialogue2"
   },
   {
-   "file": "u042_d3.mp3",
+   "file": "assets/audio/u042_d3.mp3",
    "voice": "teacher",
    "text": "Your car is ready, sir.",
    "src_text": "unit42 dialogue3"
   },
   {
-   "file": "u042_d4.mp3",
+   "file": "assets/audio/u042_d4.mp3",
    "voice": "mom",
    "text": "Great. I'll pay by phone.",
    "src_text": "unit42 dialogue4"
   },
   {
-   "file": "u042_s1.mp3",
+   "file": "assets/audio/u042_s1.mp3",
    "voice": "narrator",
    "text": "Dad called the 4S shop to book a repair for the car.",
    "src_text": "unit42 step1"
   },
   {
-   "file": "u042_s2.mp3",
+   "file": "assets/audio/u042_s2.mp3",
    "voice": "narrator",
    "text": "Dad took the car to the 4S shop...",
    "src_text": "unit42 step2"
   },
   {
-   "file": "u042_s3.mp3",
+   "file": "assets/audio/u042_s3.mp3",
    "voice": "narrator",
    "text": "...and Tom went with him.",
    "src_text": "unit42 step3"
   },
   {
-   "file": "u042_s4.mp3",
+   "file": "assets/audio/u042_s4.mp3",
    "voice": "narrator",
    "text": "The mechanic diagnosed the problem.",
    "src_text": "unit42 step4"
   },
   {
-   "file": "u042_s5.mp3",
+   "file": "assets/audio/u042_s5.mp3",
    "voice": "narrator",
    "text": "Dad asked him for an estimate of the cost.",
    "src_text": "unit42 step5"
   },
   {
-   "file": "u042_s6.mp3",
+   "file": "assets/audio/u042_s6.mp3",
    "voice": "narrator",
    "text": "He worked on the engine.",
    "src_text": "unit42 step6"
   },
   {
-   "file": "u042_s7.mp3",
+   "file": "assets/audio/u042_s7.mp3",
    "voice": "narrator",
    "text": "When they came back later to pick up the car,...",
    "src_text": "unit42 step7"
   },
   {
-   "file": "u042_s8.mp3",
+   "file": "assets/audio/u042_s8.mp3",
    "voice": "narrator",
    "text": "...Dad paid the bill with his phone.",
    "src_text": "unit42 step8"
@@ -8835,13 +8835,13 @@
    "src_text": "unit42 vocab ask for"
   },
   {
-   "file": "u042_v10.mp3",
+   "file": "assets/audio/u042_v10.mp3",
    "voice": "narrator",
    "text": "work on",
    "src_text": "unit42 vocab work on"
   },
   {
-   "file": "u042_v11.mp3",
+   "file": "assets/audio/u042_v11.mp3",
    "voice": "narrator",
    "text": "4S shop",
    "src_text": "unit42 vocab 4S shop"
@@ -8883,61 +8883,61 @@
    "src_text": "unit42 vocab estimate"
   },
   {
-   "file": "u042_v18.mp3",
+   "file": "assets/audio/u042_v18.mp3",
    "voice": "narrator",
    "text": "mechanic",
    "src_text": "unit42 vocab mechanic"
   },
   {
-   "file": "u042_v19.mp3",
+   "file": "assets/audio/u042_v19.mp3",
    "voice": "narrator",
    "text": "problem",
    "src_text": "unit42 vocab problem"
   },
   {
-   "file": "u042_v2.mp3",
+   "file": "assets/audio/u042_v2.mp3",
    "voice": "narrator",
    "text": "book",
    "src_text": "unit42 vocab book"
   },
   {
-   "file": "u042_v20.mp3",
+   "file": "assets/audio/u042_v20.mp3",
    "voice": "narrator",
    "text": "repair",
    "src_text": "unit42 vocab repair"
   },
   {
-   "file": "u042_v21.mp3",
+   "file": "assets/audio/u042_v21.mp3",
    "voice": "narrator",
    "text": "later (adv.)",
    "src_text": "unit42 vocab later (adv.)"
   },
   {
-   "file": "u042_v3.mp3",
+   "file": "assets/audio/u042_v3.mp3",
    "voice": "narrator",
    "text": "call",
    "src_text": "unit42 vocab call"
   },
   {
-   "file": "u042_v4.mp3",
+   "file": "assets/audio/u042_v4.mp3",
    "voice": "narrator",
    "text": "come back",
    "src_text": "unit42 vocab come back"
   },
   {
-   "file": "u042_v5.mp3",
+   "file": "assets/audio/u042_v5.mp3",
    "voice": "narrator",
    "text": "diagnose",
    "src_text": "unit42 vocab diagnose"
   },
   {
-   "file": "u042_v6.mp3",
+   "file": "assets/audio/u042_v6.mp3",
    "voice": "narrator",
    "text": "fix",
    "src_text": "unit42 vocab fix"
   },
   {
-   "file": "u042_v7.mp3",
+   "file": "assets/audio/u042_v7.mp3",
    "voice": "narrator",
    "text": "pay",
    "src_text": "unit42 vocab pay"
@@ -8949,79 +8949,79 @@
    "src_text": "unit42 vocab pick up"
   },
   {
-   "file": "u042_v9.mp3",
+   "file": "assets/audio/u042_v9.mp3",
    "voice": "narrator",
    "text": "take (took) in",
    "src_text": "unit42 vocab take (took) in"
   },
   {
-   "file": "u043_d1.mp3",
+   "file": "assets/audio/u043_d1.mp3",
    "voice": "clerk",
    "text": "Dad, the tire is flat!",
    "src_text": "unit43 dialogue1"
   },
   {
-   "file": "u043_d2.mp3",
+   "file": "assets/audio/u043_d2.mp3",
    "voice": "mom",
    "text": "Don't worry. I'll call for help.",
    "src_text": "unit43 dialogue2"
   },
   {
-   "file": "u043_d3.mp3",
+   "file": "assets/audio/u043_d3.mp3",
    "voice": "teacher",
    "text": "I'll put on the spare tire for you.",
    "src_text": "unit43 dialogue3"
   },
   {
-   "file": "u043_s1.mp3",
+   "file": "assets/audio/u043_s1.mp3",
    "voice": "narrator",
    "text": "Our car had a flat tire on the way home.",
    "src_text": "unit43 step1"
   },
   {
-   "file": "u043_s2.mp3",
+   "file": "assets/audio/u043_s2.mp3",
    "voice": "narrator",
    "text": "Dad called the roadside rescue service.",
    "src_text": "unit43 step2"
   },
   {
-   "file": "u043_s3.mp3",
+   "file": "assets/audio/u043_s3.mp3",
    "voice": "narrator",
    "text": "A mechanic came to help us.",
    "src_text": "unit43 step3"
   },
   {
-   "file": "u043_s4.mp3",
+   "file": "assets/audio/u043_s4.mp3",
    "voice": "narrator",
    "text": "He jacked the car up.",
    "src_text": "unit43 step4"
   },
   {
-   "file": "u043_s5.mp3",
+   "file": "assets/audio/u043_s5.mp3",
    "voice": "narrator",
    "text": "He took off the flat tire...",
    "src_text": "unit43 step5"
   },
   {
-   "file": "u043_s6.mp3",
+   "file": "assets/audio/u043_s6.mp3",
    "voice": "narrator",
    "text": "...and put the spare tire on the wheel.",
    "src_text": "unit43 step6"
   },
   {
-   "file": "u043_s7.mp3",
+   "file": "assets/audio/u043_s7.mp3",
    "voice": "narrator",
    "text": "He tightened the lug nuts with a lug wrench.",
    "src_text": "unit43 step7"
   },
   {
-   "file": "u043_s8.mp3",
+   "file": "assets/audio/u043_s8.mp3",
    "voice": "narrator",
    "text": "He lowered the car to the ground.",
    "src_text": "unit43 step8"
   },
   {
-   "file": "u043_s9.mp3",
+   "file": "assets/audio/u043_s9.mp3",
    "voice": "narrator",
    "text": "Dad thanked the mechanic and paid by phone.",
    "src_text": "unit43 step9"
@@ -9033,103 +9033,103 @@
    "src_text": "unit43 vocab change"
   },
   {
-   "file": "u043_v10.mp3",
+   "file": "assets/audio/u043_v10.mp3",
    "voice": "narrator",
    "text": "ground",
    "src_text": "unit43 vocab ground"
   },
   {
-   "file": "u043_v11.mp3",
+   "file": "assets/audio/u043_v11.mp3",
    "voice": "narrator",
    "text": "lug nut",
    "src_text": "unit43 vocab lug nut"
   },
   {
-   "file": "u043_v12.mp3",
+   "file": "assets/audio/u043_v12.mp3",
    "voice": "narrator",
    "text": "lug wrench",
    "src_text": "unit43 vocab lug wrench"
   },
   {
-   "file": "u043_v13.mp3",
+   "file": "assets/audio/u043_v13.mp3",
    "voice": "narrator",
    "text": "mechanic",
    "src_text": "unit43 vocab mechanic"
   },
   {
-   "file": "u043_v14.mp3",
+   "file": "assets/audio/u043_v14.mp3",
    "voice": "narrator",
    "text": "roadside rescue service",
    "src_text": "unit43 vocab roadside rescue service"
   },
   {
-   "file": "u043_v15.mp3",
+   "file": "assets/audio/u043_v15.mp3",
    "voice": "narrator",
    "text": "spare tire",
    "src_text": "unit43 vocab spare tire"
   },
   {
-   "file": "u043_v16.mp3",
+   "file": "assets/audio/u043_v16.mp3",
    "voice": "narrator",
    "text": "tire",
    "src_text": "unit43 vocab tire"
   },
   {
-   "file": "u043_v17.mp3",
+   "file": "assets/audio/u043_v17.mp3",
    "voice": "narrator",
    "text": "wheel",
    "src_text": "unit43 vocab wheel"
   },
   {
-   "file": "u043_v18.mp3",
+   "file": "assets/audio/u043_v18.mp3",
    "voice": "narrator",
    "text": "flat (adj.)",
    "src_text": "unit43 vocab flat (adj.)"
   },
   {
-   "file": "u043_v2.mp3",
+   "file": "assets/audio/u043_v2.mp3",
    "voice": "narrator",
    "text": "come",
    "src_text": "unit43 vocab come"
   },
   {
-   "file": "u043_v3.mp3",
+   "file": "assets/audio/u043_v3.mp3",
    "voice": "narrator",
    "text": "jack up",
    "src_text": "unit43 vocab jack up"
   },
   {
-   "file": "u043_v4.mp3",
+   "file": "assets/audio/u043_v4.mp3",
    "voice": "narrator",
    "text": "lower",
    "src_text": "unit43 vocab lower"
   },
   {
-   "file": "u043_v5.mp3",
+   "file": "assets/audio/u043_v5.mp3",
    "voice": "narrator",
    "text": "put (put) on",
    "src_text": "unit43 vocab put (put) on"
   },
   {
-   "file": "u043_v6.mp3",
+   "file": "assets/audio/u043_v6.mp3",
    "voice": "narrator",
    "text": "take (took) off",
    "src_text": "unit43 vocab take (took) off"
   },
   {
-   "file": "u043_v7.mp3",
+   "file": "assets/audio/u043_v7.mp3",
    "voice": "narrator",
    "text": "thank",
    "src_text": "unit43 vocab thank"
   },
   {
-   "file": "u043_v8.mp3",
+   "file": "assets/audio/u043_v8.mp3",
    "voice": "narrator",
    "text": "tighten",
    "src_text": "unit43 vocab tighten"
   },
   {
-   "file": "u043_v9.mp3",
+   "file": "assets/audio/u043_v9.mp3",
    "voice": "narrator",
    "text": "car",
    "src_text": "unit43 vocab car"
@@ -9309,157 +9309,157 @@
    "src_text": "unit44 vocab box"
   },
   {
-   "file": "u045_d1.mp3",
+   "file": "assets/audio/u045_d1.mp3",
    "voice": "girl",
    "text": "Wow! The bookshelf is so cool!",
    "src_text": "unit45 dialogue1"
   },
   {
-   "file": "u045_d2.mp3",
+   "file": "assets/audio/u045_d2.mp3",
    "voice": "clerk",
    "text": "Let's put our books on it!",
    "src_text": "unit45 dialogue2"
   },
   {
-   "file": "u045_s1.mp3",
+   "file": "assets/audio/u045_s1.mp3",
    "voice": "narrator",
    "text": "Tom and Dad are going to build a bookshelf for Jenny's room.",
    "src_text": "unit45 step1"
   },
   {
-   "file": "u045_s2.mp3",
+   "file": "assets/audio/u045_s2.mp3",
    "voice": "narrator",
    "text": "First, they measure the boards...",
    "src_text": "unit45 step2"
   },
   {
-   "file": "u045_s3.mp3",
+   "file": "assets/audio/u045_s3.mp3",
    "voice": "narrator",
    "text": "...and mark the places to cut.",
    "src_text": "unit45 step3"
   },
   {
-   "file": "u045_s4.mp3",
+   "file": "assets/audio/u045_s4.mp3",
    "voice": "narrator",
    "text": "Then Dad cuts the boards with a saw.",
    "src_text": "unit45 step4"
   },
   {
-   "file": "u045_s5.mp3",
+   "file": "assets/audio/u045_s5.mp3",
    "voice": "narrator",
    "text": "To make the edges smooth, they sand them.",
    "src_text": "unit45 step5"
   },
   {
-   "file": "u045_s6.mp3",
+   "file": "assets/audio/u045_s6.mp3",
    "voice": "narrator",
    "text": "To join two boards, they glue them together...",
    "src_text": "unit45 step6"
   },
   {
-   "file": "u045_s7.mp3",
+   "file": "assets/audio/u045_s7.mp3",
    "voice": "narrator",
    "text": "...and join them with screws.",
    "src_text": "unit45 step7"
   },
   {
-   "file": "u045_s8.mp3",
+   "file": "assets/audio/u045_s8.mp3",
    "voice": "narrator",
    "text": "Finally, they put the shelves on the frame, and the bookshelf is ready!",
    "src_text": "unit45 step8"
   },
   {
-   "file": "u045_v1.mp3",
+   "file": "assets/audio/u045_v1.mp3",
    "voice": "narrator",
    "text": "build",
    "src_text": "unit45 vocab build"
   },
   {
-   "file": "u045_v10.mp3",
+   "file": "assets/audio/u045_v10.mp3",
    "voice": "narrator",
    "text": "bookshelf",
    "src_text": "unit45 vocab bookshelf"
   },
   {
-   "file": "u045_v11.mp3",
+   "file": "assets/audio/u045_v11.mp3",
    "voice": "narrator",
    "text": "edge",
    "src_text": "unit45 vocab edge"
   },
   {
-   "file": "u045_v12.mp3",
+   "file": "assets/audio/u045_v12.mp3",
    "voice": "narrator",
    "text": "frame",
    "src_text": "unit45 vocab frame"
   },
   {
-   "file": "u045_v13.mp3",
+   "file": "assets/audio/u045_v13.mp3",
    "voice": "narrator",
    "text": "saw",
    "src_text": "unit45 vocab saw"
   },
   {
-   "file": "u045_v14.mp3",
+   "file": "assets/audio/u045_v14.mp3",
    "voice": "narrator",
    "text": "screw",
    "src_text": "unit45 vocab screw"
   },
   {
-   "file": "u045_v15.mp3",
+   "file": "assets/audio/u045_v15.mp3",
    "voice": "narrator",
    "text": "screwdriver",
    "src_text": "unit45 vocab screwdriver"
   },
   {
-   "file": "u045_v16.mp3",
+   "file": "assets/audio/u045_v16.mp3",
    "voice": "narrator",
    "text": "shelf",
    "src_text": "unit45 vocab shelf"
   },
   {
-   "file": "u045_v17.mp3",
+   "file": "assets/audio/u045_v17.mp3",
    "voice": "narrator",
    "text": "sawdust",
    "src_text": "unit45 vocab sawdust"
   },
   {
-   "file": "u045_v18.mp3",
+   "file": "assets/audio/u045_v18.mp3",
    "voice": "narrator",
    "text": "sandpaper",
    "src_text": "unit45 vocab sandpaper"
   },
   {
-   "file": "u045_v19.mp3",
+   "file": "assets/audio/u045_v19.mp3",
    "voice": "narrator",
    "text": "ruler",
    "src_text": "unit45 vocab ruler"
   },
   {
-   "file": "u045_v2.mp3",
+   "file": "assets/audio/u045_v2.mp3",
    "voice": "narrator",
    "text": "cut",
    "src_text": "unit45 vocab cut"
   },
   {
-   "file": "u045_v20.mp3",
+   "file": "assets/audio/u045_v20.mp3",
    "voice": "narrator",
    "text": "smooth (adj.)",
    "src_text": "unit45 vocab smooth (adj.)"
   },
   {
-   "file": "u045_v21.mp3",
+   "file": "assets/audio/u045_v21.mp3",
    "voice": "narrator",
    "text": "together (adv.)",
    "src_text": "unit45 vocab together (adv.)"
   },
   {
-   "file": "u045_v3.mp3",
+   "file": "assets/audio/u045_v3.mp3",
    "voice": "narrator",
    "text": "glue",
    "src_text": "unit45 vocab glue"
   },
   {
-   "file": "u045_v4.mp3",
+   "file": "assets/audio/u045_v4.mp3",
    "voice": "narrator",
    "text": "join",
    "src_text": "unit45 vocab join"
@@ -9477,19 +9477,19 @@
    "src_text": "unit45 vocab measure"
   },
   {
-   "file": "u045_v7.mp3",
+   "file": "assets/audio/u045_v7.mp3",
    "voice": "narrator",
    "text": "sand",
    "src_text": "unit45 vocab sand"
   },
   {
-   "file": "u045_v8.mp3",
+   "file": "assets/audio/u045_v8.mp3",
    "voice": "narrator",
    "text": "screw",
    "src_text": "unit45 vocab screw"
   },
   {
-   "file": "u045_v9.mp3",
+   "file": "assets/audio/u045_v9.mp3",
    "voice": "narrator",
    "text": "board",
    "src_text": "unit45 vocab board"
@@ -10515,49 +10515,49 @@
    "src_text": "unit51 dialogue3 (Jenny)"
   },
   {
-   "file": "u051_d4.mp3",
+   "file": "assets/audio/u051_d4.mp3",
    "voice": "clerk",
    "text": "Sure! That sounds fun!",
    "src_text": "unit51 dialogue4"
   },
   {
-   "file": "u051_s1.mp3",
+   "file": "assets/audio/u051_s1.mp3",
    "voice": "narrator",
    "text": "Jenny found Kate's number in her phone contacts.",
    "src_text": "unit51 step1"
   },
   {
-   "file": "u051_s2.mp3",
+   "file": "assets/audio/u051_s2.mp3",
    "voice": "narrator",
    "text": "She tapped the call button on her phone...",
    "src_text": "unit51 step2"
   },
   {
-   "file": "u051_s3.mp3",
+   "file": "assets/audio/u051_s3.mp3",
    "voice": "narrator",
    "text": "...and heard the phone ringing.",
    "src_text": "unit51 step3"
   },
   {
-   "file": "u051_s4.mp3",
+   "file": "assets/audio/u051_s4.mp3",
    "voice": "narrator",
    "text": "When Kate answered...",
    "src_text": "unit51 step4"
   },
   {
-   "file": "u051_s5.mp3",
+   "file": "assets/audio/u051_s5.mp3",
    "voice": "narrator",
    "text": "...Jenny said hello and identified herself.",
    "src_text": "unit51 step5"
   },
   {
-   "file": "u051_s6.mp3",
+   "file": "assets/audio/u051_s6.mp3",
    "voice": "narrator",
    "text": "Then she said why she called.",
    "src_text": "unit51 step6"
   },
   {
-   "file": "u051_s7.mp3",
+   "file": "assets/audio/u051_s7.mp3",
    "voice": "narrator",
    "text": "They talked for a while, and Jenny said goodbye.",
    "src_text": "unit51 step7"
@@ -10569,43 +10569,43 @@
    "src_text": "unit51 vocab answer"
   },
   {
-   "file": "u051_v10.mp3",
+   "file": "assets/audio/u051_v10.mp3",
    "voice": "narrator",
    "text": "tap",
    "src_text": "unit51 vocab tap"
   },
   {
-   "file": "u051_v11.mp3",
+   "file": "assets/audio/u051_v11.mp3",
    "voice": "narrator",
    "text": "talk",
    "src_text": "unit51 vocab talk"
   },
   {
-   "file": "u051_v12.mp3",
+   "file": "assets/audio/u051_v12.mp3",
    "voice": "narrator",
    "text": "call button",
    "src_text": "unit51 vocab call button"
   },
   {
-   "file": "u051_v13.mp3",
+   "file": "assets/audio/u051_v13.mp3",
    "voice": "narrator",
    "text": "contacts",
    "src_text": "unit51 vocab contacts"
   },
   {
-   "file": "u051_v14.mp3",
+   "file": "assets/audio/u051_v14.mp3",
    "voice": "narrator",
    "text": "mobile phone",
    "src_text": "unit51 vocab mobile phone"
   },
   {
-   "file": "u051_v15.mp3",
+   "file": "assets/audio/u051_v15.mp3",
    "voice": "narrator",
    "text": "number",
    "src_text": "unit51 vocab number"
   },
   {
-   "file": "u051_v16.mp3",
+   "file": "assets/audio/u051_v16.mp3",
    "voice": "narrator",
    "text": "why (conj.)",
    "src_text": "unit51 vocab why (conj.)"
@@ -10617,13 +10617,13 @@
    "src_text": "unit51 vocab call"
   },
   {
-   "file": "u051_v3.mp3",
+   "file": "assets/audio/u051_v3.mp3",
    "voice": "narrator",
    "text": "find (found)",
    "src_text": "unit51 vocab find (found)"
   },
   {
-   "file": "u051_v4.mp3",
+   "file": "assets/audio/u051_v4.mp3",
    "voice": "narrator",
    "text": "hear (heard)",
    "src_text": "unit51 vocab hear (heard)"
@@ -10635,25 +10635,25 @@
    "src_text": "unit51 vocab identify"
   },
   {
-   "file": "u051_v6.mp3",
+   "file": "assets/audio/u051_v6.mp3",
    "voice": "narrator",
    "text": "make (made)",
    "src_text": "unit51 vocab make (made)"
   },
   {
-   "file": "u051_v7.mp3",
+   "file": "assets/audio/u051_v7.mp3",
    "voice": "narrator",
    "text": "say (said)",
    "src_text": "unit51 vocab say (said)"
   },
   {
-   "file": "u051_v8.mp3",
+   "file": "assets/audio/u051_v8.mp3",
    "voice": "narrator",
    "text": "say goodbye",
    "src_text": "unit51 vocab say goodbye"
   },
   {
-   "file": "u051_v9.mp3",
+   "file": "assets/audio/u051_v9.mp3",
    "voice": "narrator",
    "text": "say hello",
    "src_text": "unit51 vocab say hello"
@@ -11391,163 +11391,163 @@
    "src_text": "unit55 vocab see / saw"
   },
   {
-   "file": "u056_d1.mp3",
+   "file": "assets/audio/u056_d1.mp3",
    "voice": "mom",
    "text": "Who are you writing to, Jenny?",
    "src_text": "unit56 dialogue1"
   },
   {
-   "file": "u056_d2.mp3",
+   "file": "assets/audio/u056_d2.mp3",
    "voice": "girl",
    "text": "I'm writing to my cousin in Shanghai.",
    "src_text": "unit56 dialogue2"
   },
   {
-   "file": "u056_d3.mp3",
+   "file": "assets/audio/u056_d3.mp3",
    "voice": "mom",
    "text": "What a nice surprise for her!",
    "src_text": "unit56 dialogue3"
   },
   {
-   "file": "u056_s1.mp3",
+   "file": "assets/audio/u056_s1.mp3",
    "voice": "narrator",
    "text": "Jenny took out some paper and a pencil to write a letter to her cousin.",
    "src_text": "unit56 step1"
   },
   {
-   "file": "u056_s2.mp3",
+   "file": "assets/audio/u056_s2.mp3",
    "voice": "narrator",
    "text": "She wrote the date and a greeting at the top.",
    "src_text": "unit56 step2"
   },
   {
-   "file": "u056_s3.mp3",
+   "file": "assets/audio/u056_s3.mp3",
    "voice": "narrator",
    "text": "She wrote about what she had been doing.",
    "src_text": "unit56 step3"
   },
   {
-   "file": "u056_s4.mp3",
+   "file": "assets/audio/u056_s4.mp3",
    "voice": "narrator",
    "text": "She told her cousin about the funny things at school.",
    "src_text": "unit56 step4"
   },
   {
-   "file": "u056_s5.mp3",
+   "file": "assets/audio/u056_s5.mp3",
    "voice": "narrator",
    "text": "She asked her cousin about her new school.",
    "src_text": "unit56 step5"
   },
   {
-   "file": "u056_s6.mp3",
+   "file": "assets/audio/u056_s6.mp3",
    "voice": "narrator",
    "text": "Then she wrote a closing...",
    "src_text": "unit56 step6"
   },
   {
-   "file": "u056_s7.mp3",
+   "file": "assets/audio/u056_s7.mp3",
    "voice": "narrator",
    "text": "...and signed the letter.",
    "src_text": "unit56 step7"
   },
   {
-   "file": "u056_s8.mp3",
+   "file": "assets/audio/u056_s8.mp3",
    "voice": "narrator",
    "text": "She put the letter in an envelope.",
    "src_text": "unit56 step8"
   },
   {
-   "file": "u056_v1.mp3",
+   "file": "assets/audio/u056_v1.mp3",
    "voice": "narrator",
    "text": "ask",
    "src_text": "unit56 vocab ask"
   },
   {
-   "file": "u056_v10.mp3",
+   "file": "assets/audio/u056_v10.mp3",
    "voice": "narrator",
    "text": "envelope",
    "src_text": "unit56 vocab envelope"
   },
   {
-   "file": "u056_v11.mp3",
+   "file": "assets/audio/u056_v11.mp3",
    "voice": "narrator",
    "text": "greeting",
    "src_text": "unit56 vocab greeting"
   },
   {
-   "file": "u056_v12.mp3",
+   "file": "assets/audio/u056_v12.mp3",
    "voice": "narrator",
    "text": "letter",
    "src_text": "unit56 vocab letter"
   },
   {
-   "file": "u056_v13.mp3",
+   "file": "assets/audio/u056_v13.mp3",
    "voice": "narrator",
    "text": "paper",
    "src_text": "unit56 vocab paper"
   },
   {
-   "file": "u056_v14.mp3",
+   "file": "assets/audio/u056_v14.mp3",
    "voice": "narrator",
    "text": "pencil",
    "src_text": "unit56 vocab pencil"
   },
   {
-   "file": "u056_v15.mp3",
+   "file": "assets/audio/u056_v15.mp3",
    "voice": "narrator",
    "text": "top",
    "src_text": "unit56 vocab top"
   },
   {
-   "file": "u056_v16.mp3",
+   "file": "assets/audio/u056_v16.mp3",
    "voice": "narrator",
    "text": "personal (adj.)",
    "src_text": "unit56 vocab personal (adj.)"
   },
   {
-   "file": "u056_v2.mp3",
+   "file": "assets/audio/u056_v2.mp3",
    "voice": "narrator",
    "text": "put (put) in",
    "src_text": "unit56 vocab put (put) in"
   },
   {
-   "file": "u056_v3.mp3",
+   "file": "assets/audio/u056_v3.mp3",
    "voice": "narrator",
    "text": "sign",
    "src_text": "unit56 vocab sign"
   },
   {
-   "file": "u056_v4.mp3",
+   "file": "assets/audio/u056_v4.mp3",
    "voice": "narrator",
    "text": "take (took) out",
    "src_text": "unit56 vocab take (took) out"
   },
   {
-   "file": "u056_v5.mp3",
+   "file": "assets/audio/u056_v5.mp3",
    "voice": "narrator",
    "text": "tell (told)",
    "src_text": "unit56 vocab tell (told)"
   },
   {
-   "file": "u056_v6.mp3",
+   "file": "assets/audio/u056_v6.mp3",
    "voice": "narrator",
    "text": "write (wrote)",
    "src_text": "unit56 vocab write (wrote)"
   },
   {
-   "file": "u056_v7.mp3",
+   "file": "assets/audio/u056_v7.mp3",
    "voice": "narrator",
    "text": "closing",
    "src_text": "unit56 vocab closing"
   },
   {
-   "file": "u056_v8.mp3",
+   "file": "assets/audio/u056_v8.mp3",
    "voice": "narrator",
    "text": "cousin",
    "src_text": "unit56 vocab cousin"
   },
   {
-   "file": "u056_v9.mp3",
+   "file": "assets/audio/u056_v9.mp3",
    "voice": "narrator",
    "text": "date",
    "src_text": "unit56 vocab date"
@@ -11955,13 +11955,13 @@
    "src_text": "unit58 vocab wrap"
   },
   {
-   "file": "u059_d1.mp3",
+   "file": "assets/audio/u059_d1.mp3",
    "voice": "clerk",
    "text": "Hi, Grandpa.",
    "src_text": "unit59 dialogue1"
   },
   {
-   "file": "u059_d2.mp3",
+   "file": "assets/audio/u059_d2.mp3",
    "voice": "girl",
    "text": "Hi, Grandpa.",
    "src_text": "unit59 dialogue2"
@@ -11973,43 +11973,43 @@
    "src_text": "unit59 dialogue3 (Dan)"
   },
   {
-   "file": "u059_d4.mp3",
+   "file": "assets/audio/u059_d4.mp3",
    "voice": "clerk",
    "text": "We brought you some tea and fruit.",
    "src_text": "unit59 dialogue4"
   },
   {
-   "file": "u059_d5.mp3",
+   "file": "assets/audio/u059_d5.mp3",
    "voice": "teacher",
    "text": "Thanks! You didn't have to bring anything.",
    "src_text": "unit59 dialogue5"
   },
   {
-   "file": "u059_d6.mp3",
+   "file": "assets/audio/u059_d6.mp3",
    "voice": "mom",
    "text": "Hi, Tom! Long time no see!",
    "src_text": "unit59 dialogue6"
   },
   {
-   "file": "u059_d7.mp3",
+   "file": "assets/audio/u059_d7.mp3",
    "voice": "clerk",
    "text": "Thanks, Grandpa. Great dinner!",
    "src_text": "unit59 dialogue7"
   },
   {
-   "file": "u059_d8.mp3",
+   "file": "assets/audio/u059_d8.mp3",
    "voice": "teacher",
    "text": "Glad you could come. See you soon!",
    "src_text": "unit59 dialogue8"
   },
   {
-   "file": "u059_s1.mp3",
+   "file": "assets/audio/u059_s1.mp3",
    "voice": "narrator",
    "text": "Grandpa (the host) greets Tom and Jenny (the guests) at the door.",
    "src_text": "unit59 step1"
   },
   {
-   "file": "u059_s2.mp3",
+   "file": "assets/audio/u059_s2.mp3",
    "voice": "narrator",
    "text": "They give him some fruit and tea they brought.",
    "src_text": "unit59 step2"
@@ -12021,7 +12021,7 @@
    "src_text": "unit59 step3"
   },
   {
-   "file": "u059_s4.mp3",
+   "file": "assets/audio/u059_s4.mp3",
    "voice": "narrator",
    "text": "Grandpa introduces them to some people.",
    "src_text": "unit59 step4"
@@ -12039,13 +12039,13 @@
    "src_text": "unit59 step6"
   },
   {
-   "file": "u059_s7.mp3",
+   "file": "assets/audio/u059_s7.mp3",
    "voice": "narrator",
    "text": "They have their dinner together.",
    "src_text": "unit59 step7"
   },
   {
-   "file": "u059_s8.mp3",
+   "file": "assets/audio/u059_s8.mp3",
    "voice": "narrator",
    "text": "At the end of the evening, the guests say goodnight and thank Grandpa.",
    "src_text": "unit59 step8"
@@ -12075,43 +12075,43 @@
    "src_text": "unit59 vocab thank"
   },
   {
-   "file": "u059_v13.mp3",
+   "file": "assets/audio/u059_v13.mp3",
    "voice": "narrator",
    "text": "aunt",
    "src_text": "unit59 vocab aunt"
   },
   {
-   "file": "u059_v14.mp3",
+   "file": "assets/audio/u059_v14.mp3",
    "voice": "narrator",
    "text": "door",
    "src_text": "unit59 vocab door"
   },
   {
-   "file": "u059_v15.mp3",
+   "file": "assets/audio/u059_v15.mp3",
    "voice": "narrator",
    "text": "dinner",
    "src_text": "unit59 vocab dinner"
   },
   {
-   "file": "u059_v16.mp3",
+   "file": "assets/audio/u059_v16.mp3",
    "voice": "narrator",
    "text": "evening",
    "src_text": "unit59 vocab evening"
   },
   {
-   "file": "u059_v17.mp3",
+   "file": "assets/audio/u059_v17.mp3",
    "voice": "narrator",
    "text": "fruit",
    "src_text": "unit59 vocab fruit"
   },
   {
-   "file": "u059_v18.mp3",
+   "file": "assets/audio/u059_v18.mp3",
    "voice": "narrator",
    "text": "grandpa",
    "src_text": "unit59 vocab grandpa"
   },
   {
-   "file": "u059_v19.mp3",
+   "file": "assets/audio/u059_v19.mp3",
    "voice": "narrator",
    "text": "guest",
    "src_text": "unit59 vocab guest"
@@ -12123,31 +12123,31 @@
    "src_text": "unit59 vocab give"
   },
   {
-   "file": "u059_v20.mp3",
+   "file": "assets/audio/u059_v20.mp3",
    "voice": "narrator",
    "text": "host",
    "src_text": "unit59 vocab host"
   },
   {
-   "file": "u059_v21.mp3",
+   "file": "assets/audio/u059_v21.mp3",
    "voice": "narrator",
    "text": "people",
    "src_text": "unit59 vocab people"
   },
   {
-   "file": "u059_v22.mp3",
+   "file": "assets/audio/u059_v22.mp3",
    "voice": "narrator",
    "text": "small talk",
    "src_text": "unit59 vocab small talk"
   },
   {
-   "file": "u059_v23.mp3",
+   "file": "assets/audio/u059_v23.mp3",
    "voice": "narrator",
    "text": "tea",
    "src_text": "unit59 vocab tea"
   },
   {
-   "file": "u059_v24.mp3",
+   "file": "assets/audio/u059_v24.mp3",
    "voice": "narrator",
    "text": "inside (adv.)",
    "src_text": "unit59 vocab inside (adv.)"
@@ -12195,79 +12195,79 @@
    "src_text": "unit59 vocab say goodnight"
   },
   {
-   "file": "u060_d1.mp3",
+   "file": "assets/audio/u060_d1.mp3",
    "voice": "clerk",
    "text": "Mom, can we watch the cartoon movie?",
    "src_text": "unit60 dialogue1"
   },
   {
-   "file": "u060_d2.mp3",
+   "file": "assets/audio/u060_d2.mp3",
    "voice": "mom",
    "text": "Sure! I'll buy the tickets on my phone.",
    "src_text": "unit60 dialogue2"
   },
   {
-   "file": "u060_d3.mp3",
+   "file": "assets/audio/u060_d3.mp3",
    "voice": "girl",
    "text": "Can we get some popcorn?",
    "src_text": "unit60 dialogue3"
   },
   {
-   "file": "u060_d4.mp3",
+   "file": "assets/audio/u060_d4.mp3",
    "voice": "mom",
    "text": "Sure! Let's go.",
    "src_text": "unit60 dialogue4"
   },
   {
-   "file": "u060_s1.mp3",
+   "file": "assets/audio/u060_s1.mp3",
    "voice": "narrator",
    "text": "Tom and Jenny found out when the cartoon movie was showing.",
    "src_text": "unit60 step1"
   },
   {
-   "file": "u060_s2.mp3",
+   "file": "assets/audio/u060_s2.mp3",
    "voice": "narrator",
    "text": "Mom bought tickets on her phone.",
    "src_text": "unit60 step2"
   },
   {
-   "file": "u060_s3.mp3",
+   "file": "assets/audio/u060_s3.mp3",
    "voice": "narrator",
    "text": "They got some popcorn at the snack counter.",
    "src_text": "unit60 step3"
   },
   {
-   "file": "u060_s4.mp3",
+   "file": "assets/audio/u060_s4.mp3",
    "voice": "narrator",
    "text": "At the entrance, the worker scanned the tickets from Mom's phone.",
    "src_text": "unit60 step4"
   },
   {
-   "file": "u060_s5.mp3",
+   "file": "assets/audio/u060_s5.mp3",
    "voice": "narrator",
    "text": "They went to their seats.",
    "src_text": "unit60 step5"
   },
   {
-   "file": "u060_s6.mp3",
+   "file": "assets/audio/u060_s6.mp3",
    "voice": "narrator",
    "text": "They watched the previews of coming attractions.",
    "src_text": "unit60 step6"
   },
   {
-   "file": "u060_s7.mp3",
+   "file": "assets/audio/u060_s7.mp3",
    "voice": "narrator",
    "text": "Then they saw the main feature.",
    "src_text": "unit60 step7"
   },
   {
-   "file": "u060_s8.mp3",
+   "file": "assets/audio/u060_s8.mp3",
    "voice": "narrator",
    "text": "At the end, they watched the credits.",
    "src_text": "unit60 step8"
   },
   {
-   "file": "u060_v1.mp3",
+   "file": "assets/audio/u060_v1.mp3",
    "voice": "narrator",
    "text": "buy (bought)",
    "src_text": "unit60 vocab buy (bought)"
@@ -12291,49 +12291,49 @@
    "src_text": "unit60 vocab end"
   },
   {
-   "file": "u060_v13.mp3",
+   "file": "assets/audio/u060_v13.mp3",
    "voice": "narrator",
    "text": "entrance",
    "src_text": "unit60 vocab entrance"
   },
   {
-   "file": "u060_v14.mp3",
+   "file": "assets/audio/u060_v14.mp3",
    "voice": "narrator",
    "text": "feature",
    "src_text": "unit60 vocab feature"
   },
   {
-   "file": "u060_v15.mp3",
+   "file": "assets/audio/u060_v15.mp3",
    "voice": "narrator",
    "text": "movie",
    "src_text": "unit60 vocab movie"
   },
   {
-   "file": "u060_v16.mp3",
+   "file": "assets/audio/u060_v16.mp3",
    "voice": "narrator",
    "text": "popcorn",
    "src_text": "unit60 vocab popcorn"
   },
   {
-   "file": "u060_v17.mp3",
+   "file": "assets/audio/u060_v17.mp3",
    "voice": "narrator",
    "text": "preview",
    "src_text": "unit60 vocab preview"
   },
   {
-   "file": "u060_v18.mp3",
+   "file": "assets/audio/u060_v18.mp3",
    "voice": "narrator",
    "text": "seat",
    "src_text": "unit60 vocab seat"
   },
   {
-   "file": "u060_v19.mp3",
+   "file": "assets/audio/u060_v19.mp3",
    "voice": "narrator",
    "text": "snack counter",
    "src_text": "unit60 vocab snack counter"
   },
   {
-   "file": "u060_v2.mp3",
+   "file": "assets/audio/u060_v2.mp3",
    "voice": "narrator",
    "text": "find (found) out",
    "src_text": "unit60 vocab find (found) out"
@@ -12345,37 +12345,37 @@
    "src_text": "unit60 vocab ticket"
   },
   {
-   "file": "u060_v21.mp3",
+   "file": "assets/audio/u060_v21.mp3",
    "voice": "narrator",
    "text": "main (adj.)",
    "src_text": "unit60 vocab main (adj.)"
   },
   {
-   "file": "u060_v3.mp3",
+   "file": "assets/audio/u060_v3.mp3",
    "voice": "narrator",
    "text": "get (got)",
    "src_text": "unit60 vocab get (got)"
   },
   {
-   "file": "u060_v4.mp3",
+   "file": "assets/audio/u060_v4.mp3",
    "voice": "narrator",
    "text": "go (went) to",
    "src_text": "unit60 vocab go (went) to"
   },
   {
-   "file": "u060_v5.mp3",
+   "file": "assets/audio/u060_v5.mp3",
    "voice": "narrator",
    "text": "scan",
    "src_text": "unit60 vocab scan"
   },
   {
-   "file": "u060_v6.mp3",
+   "file": "assets/audio/u060_v6.mp3",
    "voice": "narrator",
    "text": "see (saw)",
    "src_text": "unit60 vocab see (saw)"
   },
   {
-   "file": "u060_v7.mp3",
+   "file": "assets/audio/u060_v7.mp3",
    "voice": "narrator",
    "text": "show",
    "src_text": "unit60 vocab show"
@@ -12387,7 +12387,7 @@
    "src_text": "unit60 vocab watch"
   },
   {
-   "file": "u060_v9.mp3",
+   "file": "assets/audio/u060_v9.mp3",
    "voice": "narrator",
    "text": "cartoon movie",
    "src_text": "unit60 vocab cartoon movie"

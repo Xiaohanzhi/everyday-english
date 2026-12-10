@@ -54,8 +54,8 @@
    "grammarZh": "一般现在时",
    "img": "assets/img/unit1.jpg",
    "grammarNote": {
-    "en": "We use the simple present to talk about things we usually or often do. Examples: I brush my teeth every day. On Saturdays, Dan sleeps late. I usually eat cereal for breakfast. Time words: every day, in the morning, once a week, usually, often, sometimes, on Sundays.",
-    "zh": "一般现在时用来描述经常做、习惯性做的事。例句：I brush my teeth every day.（我每天刷牙。）On Saturdays, Dan sleeps late.（星期六丹会睡懒觉。）常搭配的时间词：every day 每天、in the morning 早上、usually 通常、often 经常、sometimes 有时。"
+    "en": "We use the simple present to talk about things we usually or often do. Examples: I brush my teeth every day. On Saturdays, Tom sleeps late. I usually eat cereal for breakfast. Time words: every day, in the morning, once a week, usually, often, sometimes, on Sundays.",
+    "zh": "一般现在时用来描述经常做、习惯性做的事。例句：I brush my teeth every day.（我每天刷牙。）On Saturdays, Tom sleeps late.（星期六汤姆会睡懒觉。）常搭配的时间词：every day 每天、in the morning 早上、usually 通常、often 经常、sometimes 有时。"
    },
    "steps": [
     {
@@ -294,7 +294,7 @@
   {
    "id": 2,
    "section": 1,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit2.jpg",
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
@@ -396,8 +396,8 @@
       "zh": "悄悄放进，滑入"
      },
      {
-      "w": "spit",
-      "ipa": "/spɪt/ (/spɛt/)",
+      "w": "spit (spat)",
+      "ipa": "/spɪt/ (/spæt/)",
       "zh": "吐（唾沫等）"
      },
      {
@@ -548,8 +548,8 @@
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
    "grammarNote": {
-    "en": "The simple present tense describes habits and routines. In this unit, Dan goes through his daily shower routine. Time markers like every morning, usually, and after that often appear. Example: 'Dan takes a shower every morning.'",
-    "zh": "一般现在时用于描述习惯和日常流程。本单元中丹每天重复同样的淋浴步骤。常见时间标志词有 every morning（每天早上）、usually（通常）、after that（之后）。例句：Dan takes a shower every morning.（丹每天早上淋浴。）"
+    "en": "The simple present tense describes habits and routines. In this unit, Tom goes through his daily shower routine. Time markers like every morning, usually, and after that often appear. Example: 'Tom takes a shower every morning.'",
+    "zh": "一般现在时用于描述习惯和日常流程。本单元中汤姆每天重复同样的淋浴步骤。常见时间标志词有 every morning（每天早上）、usually（通常）、after that（之后）。例句：Tom takes a shower every morning.（汤姆每天早上淋浴。）"
    },
    "steps": [
     {
@@ -623,7 +623,7 @@
      },
      {
       "w": "take (a shower)",
-      "ipa": "/teɪk/ (/teɪkən/)",
+      "ipa": "/teɪk/ (taken /ˈteɪkən/)",
       "zh": "洗（淋浴）"
      },
      {
@@ -798,7 +798,7 @@
   {
    "id": 4,
    "section": 1,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit4.jpg",
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
@@ -1144,13 +1144,13 @@
   {
    "id": 5,
    "section": 1,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit5.jpg",
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
    "grammarNote": {
-    "en": "The simple present is used here to describe what Pam wears depending on the weather. Note weather expressions: 'It's hot/cold.' 'It's raining/snowing.' Example: 'If it's hot, Pam wears light clothes.'",
-    "zh": "本单元用一般现在时描述帕姆根据天气穿衣的习惯。注意天气表达：It's hot/cold.（天热/冷。）It's raining/snowing.（下雨/下雪。）例句：If it's hot, Pam wears light clothes.（天热时，帕姆穿轻薄衣服。）"
+    "en": "The simple present is used here to describe what Jenny wears depending on the weather. Note weather expressions: 'It's hot/cold.' 'It's raining/snowing.' Example: 'If it's hot, Jenny wears light clothes.'",
+    "zh": "本单元用一般现在时描述珍妮根据天气穿衣的习惯。注意天气表达：It's hot/cold.（天热/冷。）It's raining/snowing.（下雨/下雪。）例句：If it's hot, Jenny wears light clothes.（天热时，珍妮穿轻薄衣服。）"
    },
    "steps": [
     {
@@ -1741,8 +1741,8 @@
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
    "grammarNote": {
-    "en": "The simple present is used to describe a repeated routine (making coffee or tea every morning). Watch the cause-and-effect chain: water heats up → drips through coffee → becomes coffee. Example: 'Pam scoops ground coffee into the filter.'",
-    "zh": "一般现在时描述每天早上冲咖啡/泡茶的重复流程。注意因果链：水加热→滴过咖啡粉→变成咖啡。例句：Pam scoops ground coffee into the filter.（帕姆把磨好的咖啡舀进滤篮。）"
+    "en": "The simple present is used to describe a repeated routine (making coffee or tea every morning). Watch the cause-and-effect chain: water heats up → drips through coffee → becomes coffee. Example: 'Jenny scoops ground coffee into the filter.'",
+    "zh": "一般现在时描述每天早上冲咖啡/泡茶的重复流程。注意因果链：水加热→滴过咖啡粉→变成咖啡。例句：Jenny scoops ground coffee into the filter.（珍妮把磨好的咖啡舀进滤篮。）"
    },
    "steps": [
     {
@@ -2001,13 +2001,13 @@
   {
    "id": 8,
    "section": 1,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit8.jpg",
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
    "grammarNote": {
-    "en": "The simple present describes the morning routine of preparing breakfast. Note the opposite pairs: lower/raise, pop up. Example: 'Dan puts two slices of bread into the toaster. The toast pops up when it's done.'",
-    "zh": "一般现在时描述准备早餐的晨间流程。注意反义词组：lower（放下）/ raise（举起）、pop up（弹起）。例句：Dan puts two slices of bread into the toaster. The toast pops up when it's done.（丹把两片面包放进烤面包机，吐司烤好时会弹起来。）"
+    "en": "The simple present describes the morning routine of preparing breakfast. Note the opposite pairs: lower/raise, pop up. Example: 'Tom puts two slices of bread into the toaster. The toast pops up when it's done.'",
+    "zh": "一般现在时描述准备早餐的晨间流程。注意反义词组：lower（放下）/ raise（举起）、pop up（弹起）。例句：Tom puts two slices of bread into the toaster. The toast pops up when it's done.（汤姆把两片面包放进烤面包机，吐司烤好时会弹起来。）"
    },
    "steps": [
     {
@@ -2271,13 +2271,13 @@
   {
    "id": 9,
    "section": 1,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit9.jpg",
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
    "grammarNote": {
-    "en": "The simple present describes a repeated cooking routine. Notice that both active and middle forms work: 'Dan fries the egg' = 'The egg fries.' Example: 'He cracks an egg into the pan. The egg fries.'",
-    "zh": "一般现在时描述每天重复的烹饪流程。注意主动与中性形式都可用：Dan fries the egg.（丹煎鸡蛋。）= The egg fries.（鸡蛋在煎。）例句：He cracks an egg into the pan. The egg fries.（他把鸡蛋磕进锅里，鸡蛋煎着。）"
+    "en": "The simple present describes a repeated cooking routine. Notice that both active and middle forms work: 'Dad fries the egg' = 'The egg fries.' Example: 'He cracks an egg into the pan. The egg fries.'",
+    "zh": "一般现在时描述每天重复的烹饪流程。注意主动与中性形式都可用：Dad fries the egg.（爸爸煎鸡蛋。）= The egg fries.（鸡蛋在煎。）例句：He cracks an egg into the pan. The egg fries.（他把鸡蛋磕进锅里，鸡蛋煎着。）"
    },
    "steps": [
     {
@@ -2439,12 +2439,12 @@
    },
    "notes": [
     {
-     "en": "'The egg fries' and 'Dan fries the egg' are both possible.",
-     "zh": "The egg fries. 和 Dan fries the egg. 两种说法都可以。"
+     "en": "'The egg fries' and 'Dad fries the egg' are both possible.",
+     "zh": "The egg fries. 和 Dad fries the egg. 两种说法都可以。"
     },
     {
-     "en": "Dan has a gas stove. Some people have electric stoves.",
-     "zh": "丹用燃气灶，有些人用电炉。"
+     "en": "Dad has a gas stove. Some people have electric stoves.",
+     "zh": "爸爸用燃气灶，有些人用电炉。"
     },
     {
      "en": "When you flip something, you turn it upside down.",
@@ -2493,8 +2493,8 @@
    "grammar": "SIMPLE PRESENT",
    "grammarZh": "一般现在时",
    "grammarNote": {
-    "en": "The simple present describes the ongoing breakfast routine. Note frequency adverbs like 'sometimes' and the phrase 'a little bit.' Example: 'Pam and Dan sit down at the table. Sometimes, he dips his toast into the yolk.'",
-    "zh": "一般现在时描述吃早餐时的日常状态。注意频率副词 sometimes（有时）和短语 a little bit（一点点）。例句：Pam and Dan sit down at the table. Sometimes, he dips his toast into the yolk.（帕姆和丹在餐桌旁坐下。有时他把吐司蘸进蛋黄里。）"
+    "en": "The simple present describes the ongoing breakfast routine. Note frequency adverbs like 'sometimes' and the phrase 'a little bit.' Example: 'Jenny and Mom sit down at the table. Sometimes, she dips her steamed bun into the soy milk.'",
+    "zh": "一般现在时描述吃早餐时的日常状态。注意频率副词 sometimes（有时）和短语 a little bit（一点点）。例句：Jenny and Mom sit down at the table. Sometimes, she dips her steamed bun into the soy milk.（珍妮和妈妈在餐桌旁坐下。有时她把包子蘸进豆浆里。）"
    },
    "steps": [
     {
@@ -2633,7 +2633,7 @@
     {
      "speaker": "Mom",
      "role": "mom",
-     "en": "Eat your egg, Jenny. We'll be late for school.",
+     "en": "Eat your porridge, Jenny. We'll be late for school.",
      "zh": "把鸡蛋吃了，珍妮。上学要迟到了。"
     },
     {
@@ -2878,7 +2878,7 @@
   {
    "id": 12,
    "section": 2,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit12.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -3119,7 +3119,7 @@
   {
    "id": 13,
    "section": 2,
-   "level": 2,
+   "level": 1,
    "en": "Starting Out",
    "zh": "开车起步",
    "grammar": "SIMPLE PAST",
@@ -3311,11 +3311,11 @@
   {
    "id": 14,
    "section": 2,
-   "level": 2,
+   "level": 3,
    "img": "assets/img/unit14.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
-    "en": "The simple past describes completed actions in the past. Regular verbs add -ed (e.g., started, pressed, turned). Irregular verbs in this unit include: put-put, let-let, took-took. Time expressions like when it got dark, when it rained, and when he wanted to back up set the past scene.",
+    "en": "The simple past describes completed actions in the past. Regular verbs add -ed (e.g., started, pressed, turned). Irregular verbs in this unit include: put-put, let-let, take-took. Time expressions like when it got dark, when it rained, and when he wanted to back up set the past scene.",
     "zh": "一般过去时描述过去完成的动作。规则动词加 -ed（如 started、pressed、turned）。本单元的不规则动词有：put-put、let-let、take-took。时间表达如 when it got dark（天黑时）、when it rained（下雨时）、when he wanted to back up（要倒车时）都用来设定过去的场景。"
    },
    "steps": [
@@ -3553,12 +3553,12 @@
   {
    "id": 15,
    "section": 2,
-   "level": 2,
+   "level": 3,
    "img": "assets/img/unit15.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
-    "en": "The simple past is used for a sequence of driving events that happened and ended. Regular verbs: parked, pumped, checked, locked, stopped. Irregular verbs: drive-drove, get-got, give-gave, go-went, tell-told. Time markers: once, at the end of her trip, when the light turned green.",
-    "zh": "一般过去时用来描述一连串已经发生并结束的驾驶事件。规则动词：parked、pumped、checked、locked、stopped。不规则动词：drive-drove、get-got、give-gave、go-went、tell-told。时间标志词：once（有一次）、at the end of her trip（行程结束时）、when the light turned green（灯变绿时）。"
+    "en": "The simple past is used for a sequence of driving events that happened and ended. Regular verbs: parked, locked, stopped, turned, crossed. Irregular verbs: drive-drove, get-got, give-gave, go-went, tell-told. Time markers: once, at the end of his trip, when the light turned green.",
+    "zh": "一般过去时用来描述一连串已经发生并结束的驾驶事件。规则动词：parked、locked、stopped、turned、crossed。不规则动词：drive-drove、get-got、give-gave、go-went、tell-told。时间标志词：once（有一次）、at the end of his trip（行程结束时）、when the light turned green（灯变绿时）。"
    },
    "steps": [
     {
@@ -4362,7 +4362,7 @@
   {
    "id": 18,
    "section": 2,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit18.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -4607,6 +4607,10 @@
    },
    "steps": [
     {
+     "en": "I scanned the code and unlocked a shared bike.",
+     "zh": "我扫码解锁了一辆共享单车。"
+    },
+    {
      "en": "I put on my helmet.",
      "zh": "我戴上头盔。"
     },
@@ -4629,10 +4633,6 @@
     {
      "en": "To slow down, I squeezed the brakes.",
      "zh": "要减速时，我捏紧刹车。"
-    },
-    {
-     "en": "I scanned the code and unlocked a shared bike.",
-     "zh": "我扫码解锁了一辆共享单车。"
     },
     {
      "en": "After the ride, I parked it in the bike parking area.",
@@ -4986,7 +4986,7 @@
   {
    "id": 21,
    "section": 3,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit21.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -5195,7 +5195,7 @@
   {
    "id": 22,
    "section": 3,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit22.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -5399,8 +5399,8 @@
    "img": "assets/img/unit23.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
-    "en": "The whole recipe is narrated in the simple past (diced, fried, stirred, heated, added, boiled, drained, ladled). Some verbs also have active intransitive uses such as 'the meat fried' and 'the water boiled.'",
-    "zh": "整个食谱都用一般过去时叙述（diced 切丁、fried 煎、stirred 翻炒、heated 加热、added 加入、boiled 煮、drained 沥干、ladled 舀浇）。有些动词也作不及物动词用，如 the meat fried（肉煎着）、the water boiled（水煮开了）。"
+    "en": "The whole recipe is narrated in the simple past (diced, fried, stirred, heated, added, boiled, drained, ladled). Some verbs also have active intransitive uses such as 'the egg fried' and 'the water boiled.'",
+    "zh": "整个食谱都用一般过去时叙述（diced 切丁、fried 煎、stirred 翻炒、heated 加热、added 加入、boiled 煮、drained 沥干、ladled 舀浇）。有些动词也作不及物动词用，如 the egg fried（鸡蛋煎着）、the water boiled（水煮开了）。"
    },
    "steps": [
     {
@@ -5573,7 +5573,7 @@
      "zh": "中国超市既有鲜面条也有挂面。"
     }
    ],
-   "en": "Making Spaghetti",
+   "en": "Tomato and Egg Noodles",
    "zh": "做番茄鸡蛋面",
    "grammarZh": "一般过去时",
    "family": [
@@ -5592,7 +5592,7 @@
   {
    "id": 24,
    "section": 3,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit24.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -5749,7 +5749,7 @@
    "china": [
     {
      "en": "Almost every Chinese family cooks rice with an electric rice cooker.",
-     "zh": "几乎每个中国家庭都用电磁炉配锅或电饭煲煮饭。"
+     "zh": "几乎每个中国家庭都用电饭煲煮饭。"
     },
     {
      "en": "Rinsing rice is still common, but many people buy ready-to-cook rice.",
@@ -6020,7 +6020,7 @@
   {
    "id": 26,
    "section": 3,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit26.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -6205,8 +6205,8 @@
      "zh": "中国家庭饭后通常由一个人（常是做饭的妈妈）收拾；用保鲜盒装剩菜放进冰箱也很普遍。"
     },
     {
-     "en": "Chinese homes usually have a kitchen waste (湿垃圾) and other waste (干垃圾) sorting bin, especially in cities like Beijing and Shanghai.",
-     "zh": "现在中国城市（如北京、上海）家里一般会把厨余垃圾和其他垃圾分类装桶。"
+     "en": "Many Chinese families have a kitchen waste (湿垃圾) and other waste (干垃圾) sorting bin, especially in cities like Beijing and Shanghai.",
+     "zh": "不少中国城市（如北京、上海）的家庭会把厨余垃圾和其他垃圾分类装桶。"
     },
     {
      "en": "Leftovers are often eaten for the next day's lunch, rather than being thrown away.",
@@ -6232,7 +6232,7 @@
   {
    "id": 27,
    "section": 3,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit27.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -6418,11 +6418,11 @@
      "zh": "洗碗机在中国家庭里还不普及，大多数人还是在水槽边手洗碗筷。"
     },
     {
-     "en": "Chinese kitchens usually have a two-compartment sink with hot water on tap; a dish rack near the window is very common.",
-     "zh": "中国厨房一般是双槽洗菜池，有热水；窗边放个沥水碗架也很常见。"
+     "en": "Many Chinese kitchens have a two-compartment sink with hot water on tap; a dish rack near the window is very common.",
+     "zh": "不少中国厨房是双槽洗菜池，有热水；窗边放个沥水碗架也很常见。"
     },
     {
-     "en": "Dish soap is usually called 'xiéjīng (洗洁精)' in Chinese; people also use baking soda or hot water to cut grease.",
+     "en": "Dish soap is usually called 'xǐjiéjīng (洗洁精)' in Chinese; people also use baking soda or hot water to cut grease.",
      "zh": "洗洁精中文就叫“洗洁精”；去油重时也会用热水或小苏打。"
     }
    ],
@@ -6776,8 +6776,8 @@
    "dialogue": [],
    "china": [
     {
-     "en": "In China, most people listen to music with Bluetooth earphones or earbuds; wired earphone jacks are disappearing from new phones.",
-     "zh": "在中国，大家主要用蓝牙耳机听歌，新手机几乎没有了耳机孔。"
+     "en": "In China, many people listen to music with Bluetooth earphones or earbuds; many new phones have dropped the 3.5mm headphone jack, though some mid-range phones still keep it.",
+     "zh": "在中国，很多人用蓝牙耳机听歌；不少新手机取消了 3.5mm 耳机孔，部分中端机型仍保留耳机孔。"
     },
     {
      "en": "Kids' listening time on the phone is often limited by parents, for eye and ear health.",
@@ -6803,7 +6803,7 @@
   {
    "id": 30,
    "section": 3,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit30.jpg",
    "grammar": "SIMPLE PAST",
    "grammarNote": {
@@ -7452,7 +7452,7 @@
    "img": "assets/img/unit33.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
-    "en": "The simple past tense describes completed actions in the past. Many verbs here are irregular: babysit→babysat, draw→drew, put→put, read→read, take→took. / 一般过去时描述过去已完成的动作。本单元很多动词是不规则的：babysit→babysat、draw→drew、put→put、read→read、take→took。",
+    "en": "The simple past tense describes completed actions in the past. Many verbs here are irregular: take care of→took care of, draw→drew, put→put, read→read, take→took. / 一般过去时描述过去已完成的动作。本单元很多动词是不规则的：take care of→took care of、draw→drew、put→put、read→read、take→took。",
     "zh": "一般过去时"
    },
    "steps": [
@@ -8034,7 +8034,7 @@
   {
    "id": 35,
    "section": 4,
-   "level": 1,
+   "level": 2,
    "img": "assets/img/unit35.jpg",
    "grammar": "Simple Future",
    "grammarNote": {
@@ -8250,7 +8250,7 @@
    "img": "assets/img/unit36.jpg",
    "grammar": "Simple Present",
    "grammarNote": {
-    "en": "The simple present tense describes habits, routines, and general facts. Here Pam and Dan regularly clean different rooms of the house. / 一般现在时描述习惯、日常和一般事实。这里帕姆和丹定期打扫家里不同的房间。",
+    "en": "The simple present tense describes habits, routines, and general facts. Here Tom and Jenny regularly clean different rooms of the house. / 一般现在时描述习惯、日常和一般事实。这里汤姆和珍妮定期打扫家里不同的房间。",
     "zh": "一般现在时"
    },
    "steps": [
@@ -9130,8 +9130,8 @@
    "img": "assets/img/unit39.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
-    "en": "The simple past tense describes completed plant-care actions. Irregular verbs include: fill→filled, water→watered, pull→pulled, loosen→loosened, pick→picked.",
-    "zh": "一般过去时描述已完成的养花动作：filled 装满、watered 浇水、pulled 拔、loosened 松、picked 摘。"
+    "en": "The simple past tense describes completed plant-care actions. Regular verbs (-ed) include: fill→filled, water→watered, pull→pulled, loosen→loosened, pick→picked.",
+    "zh": "一般过去时描述已完成的养花动作。规则动词加 -ed：filled 装满、watered 浇水、pulled 拔、loosened 松、picked 摘。"
    },
    "steps": [
     {
@@ -10801,8 +10801,8 @@
    "img": "assets/img/unit47.jpg",
    "grammar": "simple present",
    "grammarNote": {
-    "en": "The simple present tense describes Tom's regular routine of grocery shopping from start to finish.",
-    "zh": "这里用一般现在时描述汤姆一贯的买菜购物流程，从进超市到结账。"
+    "en": "The simple present tense describes Jenny's regular routine of grocery shopping from start to finish.",
+    "zh": "这里用一般现在时描述珍妮一贯的买菜购物流程，从进超市到结账。"
    },
    "steps": [
     {
@@ -11434,8 +11434,8 @@
      "zh": "在中国银行，你要取号、在等候区等待、看屏幕叫号。"
     },
     {
-     "en": "Chinese banks use ID cards and electronic records instead of passbooks; kids usually go with parents for big money or new cards.",
-     "zh": "中国银行用身份证和电子记录，不用存折；孩子通常是陪家长去办大额业务或开新卡。"
+     "en": "Chinese banks commonly use ID cards together with electronic records; passbooks are still available if needed. Kids usually go with parents for big money or new cards.",
+     "zh": "银行常用身份证配合电子记录办理，也仍可办理存折；孩子通常是陪家长去办大额业务或开新卡。"
     }
    ],
    "en": "Going to a Bank",
@@ -11461,8 +11461,8 @@
    "img": "assets/img/unit50.jpg",
    "grammar": "simple past",
    "grammarNote": {
-    "en": "The simple past tense tells the story of Kate's trip to an ATM to withdraw cash.",
-    "zh": "这里用一般过去时讲述凯特去自动取款机取钱的经历。"
+    "en": "The simple past tense tells the story of Mom's trip to an ATM to withdraw cash.",
+    "zh": "这里用一般过去时讲述妈妈去自动取款机取钱的经历。"
    },
    "steps": [
     {
@@ -11893,7 +11893,7 @@
   {
    "id": 52,
    "section": 5,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit52.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
@@ -12133,7 +12133,7 @@
   {
    "id": 53,
    "section": 5,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit53.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
@@ -12476,12 +12476,12 @@
    },
    "notes": [
     {
-     "en": "Pam says \"He can't come to the phone.\" This is a way of not giving too much information about Dan.",
-     "zh": "帕姆说“He can't come to the phone”（他没法来接电话），这是一种不透露丹太多信息的委婉说法。"
+     "en": "Jenny says \"He can't come to the phone.\" This is a way of not giving too much information about Mom.",
+     "zh": "珍妮说“He can't come to the phone”（他没法来接电话），这是一种不透露妈妈太多信息的委婉说法。"
     },
     {
-     "en": "The caller left a message for Dan with Pam.",
-     "zh": "来电者通过帕姆给丹留了言。"
+     "en": "The caller left a message for Mom with Jenny.",
+     "zh": "来电者通过珍妮给妈妈留了言。"
     },
     {
      "en": "Notepaper is usually small, especially for taking short messages. Many sheets of notepaper joined together make a notepad.",
@@ -12492,8 +12492,8 @@
      "zh": "回电话就是给给你留言的人回拨过去。"
     },
     {
-     "en": "Pam offered to take a message by saying, \"Can I take a message?\" Other ways to say this are: \"Would you like to leave a message?\" and \"Is there any message?\"",
-     "zh": "帕姆通过说“Can I take a message?”主动提出捎口信。其他说法有：“Would you like to leave a message?”和“Is there any message?”"
+     "en": "Jenny offered to take a message by saying, \"Can I take a message?\" Other ways to say this are: \"Would you like to leave a message?\" and \"Is there any message?\"",
+     "zh": "珍妮通过说“Can I take a message?”主动提出捎口信。其他说法有：“Would you like to leave a message?”和“Is there any message?”"
     }
    ],
    "dialogue": [
@@ -12557,7 +12557,7 @@
   {
    "id": 55,
    "section": 5,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit55.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
@@ -12755,7 +12755,7 @@
   {
    "id": 56,
    "section": 5,
-   "level": 1,
+   "level": 3,
    "img": "assets/img/unit56.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
@@ -13903,7 +13903,7 @@
   {
    "id": 61,
    "section": 6,
-   "level": 1,
+   "level": 3,
    "en": "Eating at a Fast Food Restaurant",
    "zh": "在快餐店就餐",
    "grammar": "SIMPLE PAST",

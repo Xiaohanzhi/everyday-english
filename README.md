@@ -1,6 +1,6 @@
-# 情景英语 Everyday English — 学习网页（61 单元完整版）
+# 情景英语 Everyday English — 学习网页（73 单元完整版）
 
-改编自《English for Everyday Activities: A Picture Process Dictionary》(L. J. Zwier, New Readers Press) 的中英双语日常英语学习站。**61 单元全量完成**：手机/电脑通用、家庭共学、随时访问、学习记录本地保存 + 导出/导入备份。
+改编自《English for Everyday Activities: A Picture Process Dictionary》(L. J. Zwier, New Readers Press) 的中英双语日常英语学习站。**73 单元全量完成（7 个板块）**：手机/电脑通用、家庭共学、随时访问、学习记录本地保存 + 导出/导入备份。
 
 ## 功能清单
 
@@ -18,22 +18,21 @@
 eea-app/
 ├── index.html          # 单文件应用（内联 CSS/JS/数据），hash 路由
 ├── units_data.json     # 单元数据（内容源，已内联进 index.html）
-├── audio_manifest.json # 配音清单（2532 条，音频文件名的权威依据）
+├── audio_manifest.json # 配音清单（2442 条，音频文件名的权威依据）
 ├── build_data.py       # 数据/清单生成脚本
-├── extra_js.js         # 页面附加脚本
 ├── docs/
 │   └── 需求大纲-EEA学习网页.md  # 项目需求大纲
 └── assets/
-    ├── img/            # 61 张单元场景插画 + 61 张竖版分镜漫画（AI 原创，扁平卡通）
-    └── audio/          # 2532 条配音 mp3（u001_s1.mp3=单元1步骤1，_d=对话，_v=词汇）
+    ├── img/            # 73 张单元场景插画 + 73 张竖版分镜漫画（AI 原创，扁平卡通）
+    └── audio/          # 2442 条配音 mp3（u001_s1.mp3=单元1步骤1，_d=对话，_v=词汇）
 ```
 
 ## 数据 Schema（units_data.json）
 
 | 字段 | 说明 |
 |---|---|
-| id | 3 位数字字符串（"001"…"061"） |
-| section | 板块编号 1–6 |
+| id | 3 位数字字符串（"001"…"073"） |
+| section | 板块编号 1–7 |
 | level | 难度等级 |
 | en / zh | 单元英文/中文标题 |
 | grammar / grammarZh | 语法标签（中英） |
@@ -56,7 +55,8 @@ eea-app/
 
 > 在线版已将 index.html + 插画 + 配音（assets/）整体打包发布，打开即有图有声。学习记录保存在**访问设备的浏览器本地**（localStorage），页面页脚提供「导出学习记录 / 导入学习记录」可随时备份与恢复。
 >
-> 更新发布：修改后同步 `_deploy/` 目录（index.html + assets/），执行 `lark-cli apps +deploy --dir ./_deploy --app-id app_17ezea00f0p` 重新发布（同一链接自动更新）。
+> 更新发布：编辑 `assets/` 与 `index.html` 后，用仓库脚本 `bash scripts/deploy.sh` 一键发布（脚本自动同步 `_deploy_v2/`、剔除备份目录、打包前做 50.5MB 体积校验，体积超限直接中止；校验通过后 `lark-cli apps +deploy --dir .` 发布到 `app_17ezea00f0p`，同一链接自动更新）。
+> 发布目录只允许 `_deploy_v2/`（仅 `index.html` + `assets/`）；**禁止**在仓库根目录或 `_deploy/`、`_deploy_web/` 上跑 `--dir .`，那些目录含备份素材，必然超出体积上限。
 
 ## 版权与内容说明
 
