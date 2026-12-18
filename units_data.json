@@ -8836,7 +8836,7 @@
    "dialogue": [
     {
      "speaker": "cat",
-     "role": "girl",
+     "role": "pet",
      "en": "Meow!",
      "zh": "喵！"
     },
@@ -8848,7 +8848,7 @@
     },
     {
      "speaker": "cat",
-     "role": "girl",
+     "role": "pet",
      "en": "Rrrrr...",
      "zh": "呼噜噜……"
     },
@@ -9086,7 +9086,7 @@
     },
     {
      "speaker": "dog",
-     "role": "clerk",
+     "role": "pet",
      "en": "Woof! Woof!",
      "zh": "汪！汪！"
     },
@@ -9273,7 +9273,7 @@
    "dialogue": [
     {
      "speaker": "Grandma",
-     "role": "mom",
+     "role": "grandma",
      "en": "Thank you! You are a good helper.",
      "zh": "谢谢你！你真是个好帮手。"
     }
@@ -13630,7 +13630,7 @@
     },
     {
      "speaker": "Aunt",
-     "role": "mom",
+     "role": "grandma",
      "en": "Hi, Tom! Long time no see!",
      "zh": "嗨，汤姆！好久不见！"
     },

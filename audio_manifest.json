@@ -7,7 +7,9 @@
   "dad": "一位温和稳重的年轻爸爸声音，发音清晰标准的美式英语，用爸爸对孩子说话的语气朗读：",
   "man": "一位友善自然的成年男士声音，发音清晰标准的美式英语，用日常礼貌交谈的语气朗读：",
   "mom": "一位温柔亲切的年轻妈妈声音，发音清晰标准的美式英语，用妈妈对孩子说话的语气朗读：",
-  "teacher": "一位温和友善的年轻老师声音，发音清晰标准的美式英语，用老师上课时清楚温和的语气朗读："
+  "grandma": "一位慈祥温和的奶奶声音，发音清晰标准的美式英语，用奶奶对孙辈说话那样亲切和缓的语气朗读：",
+  "teacher": "一位温和友善的年轻老师声音，发音清晰标准的美式英语，用老师上课时清楚温和的语气朗读：",
+  "pet": "一只可爱小宠物的拟声，自然可爱的「喵」「汪汪」叫声，轻盈软萌，不要像孩子朗读："
  },
  "outDir": "/home/user/Doubao/chats/38443904742728450/eea-app/assets/audio",
  "items": [
@@ -7825,7 +7827,7 @@
   },
   {
    "file": "assets/audio/u037_d1.mp3",
-   "voice": "girl",
+   "voice": "pet",
    "text": "Meow!",
    "src_text": "unit37 dialogue1 (cat)"
   },
@@ -7837,7 +7839,7 @@
   },
   {
    "file": "assets/audio/u037_d3.mp3",
-   "voice": "girl",
+   "voice": "pet",
    "text": "Rrrrr...",
    "src_text": "unit37 dialogue3 (cat)"
   },
@@ -8035,7 +8037,7 @@
   },
   {
    "file": "assets/audio/u038_d2.mp3",
-   "voice": "clerk",
+   "voice": "pet",
    "text": "Woof! Woof!",
    "src_text": "unit38 dialogue2 (dog)"
   },
@@ -8240,7 +8242,7 @@
   {
    "file": "assets/audio/u039_d1.mp3",
    "text": "Thank you! You are a good helper.",
-   "voice": "mom",
+   "voice": "grandma",
    "src_text": "unit39 dialogue1"
   },
   {
@@ -11989,7 +11991,7 @@
   },
   {
    "file": "assets/audio/u059_d6.mp3",
-   "voice": "mom",
+   "voice": "grandma",
    "text": "Hi, Tom! Long time no see!",
    "src_text": "unit59 dialogue6"
   },
