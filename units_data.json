@@ -520,8 +520,8 @@
    "family": [
     {
      "parent": {
-      "en": "How long do you brush your teeth?",
-      "zh": "你刷牙要多久？"
+      "en": "How do you brush your teeth?",
+      "zh": "你是怎么刷牙的？"
      },
      "child": {
       "en": "I brush up and down, and then I floss.",
@@ -2634,7 +2634,7 @@
      "speaker": "Mom",
      "role": "mom",
      "en": "Eat your porridge, Jenny. We'll be late for school.",
-     "zh": "把鸡蛋吃了，珍妮。上学要迟到了。"
+     "zh": "把粥喝了，珍妮。上学要迟到了。"
     },
     {
      "speaker": "Jenny",
@@ -2865,11 +2865,11 @@
    "family": [
     {
      "parent": {
-      "en": "Do you have your key and bag?",
+      "en": "Do you have your key card and bag?",
       "zh": "门禁卡和书包带了吗？"
      },
      "child": {
-      "en": "Yes. I take my bus card and my bag.",
+      "en": "Yes. I take my key card and my bag.",
       "zh": "带了。我带上门禁卡和书包。"
      }
     }
@@ -6188,13 +6188,13 @@
    "dialogue": [
     {
      "speaker": "Kate",
-     "role": "家人",
+     "role": "girl",
      "en": "Paul and I will clear up.",
      "zh": "我和保罗来收拾。"
     },
     {
      "speaker": "Paul",
-     "role": "家人",
+     "role": "clerk",
      "en": "Yeah. The rest of you just sit and relax.",
      "zh": "对，你们其他人坐着歇会儿吧。"
     }
@@ -6414,8 +6414,8 @@
    "dialogue": [],
    "china": [
     {
-     "en": "Dishwashers are still not common in Chinese homes; most people wash dishes by hand at the kitchen sink.",
-     "zh": "洗碗机在中国家庭里还不普及，大多数人还是在水槽边手洗碗筷。"
+     "en": "Dishwashers are still not common in Chinese homes; many people still wash dishes by hand at the kitchen sink.",
+     "zh": "洗碗机在中国家庭里还不普及，很多人还是在水槽边手洗碗筷。"
     },
     {
      "en": "Many Chinese kitchens have a two-compartment sink with hot water on tap; a dish rack near the window is very common.",
@@ -6765,7 +6765,7 @@
      "zh": "turn up 是把声音调大，turn down 是把声音调小。"
     },
     {
-     "en": "Wearing earphones helps others in the room enjoy quiet. You hear the music only yourself.",
+     "en": "Wearing earphones helps others in the room enjoy quiet. Only you can hear the music.",
      "zh": "戴上耳机不会吵到房间里的其他人，音乐只属于你自己。"
     },
     {
@@ -8836,25 +8836,25 @@
    "dialogue": [
     {
      "speaker": "cat",
-     "role": "猫",
+     "role": "girl",
      "en": "Meow!",
      "zh": "喵！"
     },
     {
      "speaker": "Tom",
-     "role": "汤姆",
+     "role": "clerk",
      "en": "Good Kitty.",
      "zh": "乖猫咪。"
     },
     {
      "speaker": "cat",
-     "role": "猫",
+     "role": "girl",
      "en": "Rrrrr...",
      "zh": "呼噜噜……"
     },
     {
      "speaker": "Tom",
-     "role": "汤姆",
+     "role": "clerk",
      "en": "Come on Kitty, get the string.",
      "zh": "来吧猫咪，抓绳子。"
     }
@@ -9080,19 +9080,19 @@
    "dialogue": [
     {
      "speaker": "owner",
-     "role": "主人",
+     "role": "clerk",
      "en": "Here, Blackie. Come on, boy.",
      "zh": "来，布雷基，过来，小家伙。"
     },
     {
      "speaker": "dog",
-     "role": "狗",
+     "role": "clerk",
      "en": "Woof! Woof!",
      "zh": "汪！汪！"
     },
     {
      "speaker": "owner",
-     "role": "主人",
+     "role": "clerk",
      "en": "Go get it!",
      "zh": "去把它捡回来！"
     }
@@ -10370,8 +10370,8 @@
    "img": "assets/img/unit45.jpg",
    "grammar": "simple present",
    "grammarNote": {
-    "en": "The simple present tense describes general, repeatable steps for building a bookshelf: measure, mark, cut, sand, glue, screw.",
-    "zh": "这里用一般现在时讲解装书架的可重复步骤：量尺寸、划线、锯、打磨、粘、拧螺丝。"
+    "en": "The simple present tense describes general, repeatable steps for building a bookshelf: measure, mark, cut, sand, glue, screw. The first sentence introduces the plan with 'are going to'; the steps that follow use the simple present.",
+    "zh": "这里用一般现在时讲解装书架的可重复步骤：量尺寸、划线、锯、打磨、粘、拧螺丝。第一句用 are going to 引出计划，后面各步骤用一般现在时。"
    },
    "steps": [
     {
@@ -14354,8 +14354,8 @@
    "grammarZh": "祈使句",
    "img": "assets/img/unit63.jpg",
    "grammarNote": {
-    "en": "We use the imperative to give instructions. The verb comes first, without “you”. Examples: Open your books. Raise your hand. Line up, please. We can add “please” to be polite: Open your books, please.",
-    "zh": "祈使句用来发出指令，动词开头、不加主语 you。例句：Open your books.（打开课本。）Raise your hand.（举手。）Line up, please.（请排队。）加 please 更有礼貌。"
+    "en": "We use the imperative to give instructions. The verb comes first, without “you”. Examples: Open your books. Raise your hand. Line up, please. We can add “please” to be polite: Open your books, please. In this story the narrative is in the simple present; the imperative appears in the teacher's quoted instructions.",
+    "zh": "祈使句用来发出指令，动词开头、不加主语 you。例句：Open your books.（打开课本。）Raise your hand.（举手。）Line up, please.（请排队。）加 please 更有礼貌。本单元叙述用一般现在时，祈使句出现在老师说的原话里。"
    },
    "steps": [
     {
@@ -14975,8 +14975,8 @@
    "grammarZh": "祈使句",
    "img": "assets/img/unit66.jpg",
    "grammarNote": {
-    "en": "We use the imperative to tell someone what to do. The verb comes first: Put your toys away. Pick up the blocks. Put the blocks in the box. To be polite, we can say “please”: Put your toys away, please.",
-    "zh": "祈使句用来告诉别人做什么，动词开头：Put your toys away.（把玩具收好。）Pick up the blocks.（捡起积木。）加 please 更礼貌：Put your toys away, please."
+    "en": "We use the imperative to tell someone what to do. The verb comes first: Put your toys away. Pick up the blocks. Put the blocks in the box. To be polite, we can say “please”: Put your toys away, please. The story is told in the simple present; the imperative appears in Mom's quoted words.",
+    "zh": "祈使句用来告诉别人做什么，动词开头：Put your toys away.（把玩具收好。）Pick up the blocks.（捡起积木。）加 please 更礼貌：Put your toys away, please.本单元叙述用一般现在时，祈使句出现在妈妈说的原话里。"
    },
    "steps": [
     {

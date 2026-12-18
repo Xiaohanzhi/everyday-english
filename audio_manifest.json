@@ -5404,7 +5404,7 @@
   },
   {
    "file": "assets/audio/u026_d1.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Paul and I will clear up.",
    "src_text": "unit26 dialogue1 (Kate)"
   },
@@ -7822,7 +7822,7 @@
   },
   {
    "file": "assets/audio/u037_d1.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Meow!",
    "src_text": "unit37 dialogue1 (cat)"
   },
@@ -7834,7 +7834,7 @@
   },
   {
    "file": "assets/audio/u037_d3.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Rrrrr...",
    "src_text": "unit37 dialogue3 (cat)"
   },

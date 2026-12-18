@@ -15,21 +15,31 @@ cd "$ROOT"
 echo "== 1/4 同步发布目录（只保留 index.html + assets/）"
 mkdir -p "$DEPLOY/assets/img" "$DEPLOY/assets/audio"
 cp -f index.html "$DEPLOY/index.html"
-# 部署用素材：场景图 1400 宽 q70、漫画 800 宽 q70（见 _suggestions/v192/recompress.py）
+# 部署用素材：场景图 1400 宽、漫画 800 宽，统一转 WebP q70（P2-02 体积优化）
 python3 - <<'PY'
-import os
+import os, re
+from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-root=os.getcwd(); dep=os.path.join(root,'_deploy_v2','assets','img')
-def sync(src,dst,width,q):
+root=os.getcwd(); dep=os.path.join(root,'_deploy_v2')
+def sync(job):
+    src,dst,width,q=job
     if not os.path.exists(src): return
     if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src): return
     im=Image.open(src).convert('RGB')
     h=round(im.size[1]*width/im.size[0])
-    im.resize((width,h), Image.LANCZOS).save(dst, quality=q, optimize=True, progressive=True)
+    im.resize((width,h), Image.LANCZOS).save(dst, 'WEBP', quality=q, method=4)
+jobs=[]
 for u in range(1,74):
-    sync(f'assets/img/unit{u}.jpg',       f'_deploy_v2/assets/img/unit{u}.jpg',       1400, 70)
-    sync(f'assets/img/unit{u}-comic.jpg', f'_deploy_v2/assets/img/unit{u}-comic.jpg', 800, 70)
-print('图片同步完成')
+    jobs.append((f'assets/img/unit{u}.jpg',       f'{dep}/assets/img/unit{u}.webp',       1400, 70))
+    jobs.append((f'assets/img/unit{u}-comic.jpg', f'{dep}/assets/img/unit{u}-comic.webp', 800, 70))
+with ThreadPoolExecutor(8) as ex:
+    list(ex.map(sync, jobs))
+# 部署版 index.html 的图片引用改为 .webp
+hp=os.path.join(dep,'index.html')
+html=open(hp,encoding='utf-8').read()
+html2,n=re.subn(r'assets/img/(unit\d+(?:-comic)?)\.jpg', r'assets/img/\1.webp', html)
+open(hp,'w',encoding='utf-8').write(html2)
+print('图片同步完成（WebP），index.html 改写引用 %d 处' % n)
 PY
 
 # 音频：部署用 32kbps 单声道（源仓库保持高码率，原始备份在 _suggestions/backup_audio_v194/）
@@ -52,7 +62,7 @@ find "$DEPLOY" -mindepth 1 -maxdepth 1 \
      ! -name index.html ! -name assets -exec rm -rf {} +
 find "$DEPLOY/assets" -mindepth 1 -maxdepth 1 \
      ! -name img ! -name audio -exec rm -rf {} +
-find "$DEPLOY/assets/img" -type f ! -name '*.jpg' -delete
+find "$DEPLOY/assets/img" -type f ! -name '*.webp' -delete
 find "$DEPLOY/assets/audio" -type f ! -name '*.mp3' -delete
 
 echo "== 3/4 体积校验（zip 上限 ${MAX_ZIP} B）"

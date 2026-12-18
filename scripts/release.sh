@@ -89,9 +89,8 @@ if [[ "$DRY_RUN" == "1" ]]; then
   exit 0
 fi
 
-# ---------- 4. 打 tag 并推送 ----------
-git tag "$VERSION"
-git push origin "$VERSION"
+# ---------- 4. 先推送提交（Release 创建成功前不打 tag，避免留孤立 tag） ----------
+git push origin HEAD
 
 # ---------- 5. 用 GitHub API 创建 Release ----------
 TOKEN=$(python3 -c "
@@ -122,6 +121,14 @@ HTTP_CODE=$(curl -s -o /tmp/release_resp.json -w '%{http_code}' \
 if [[ "$HTTP_CODE" == "201" ]]; then
   URL=$(python3 -c "import json; print(json.load(open('/tmp/release_resp.json')).get('html_url',''))")
   echo "✅ Release $VERSION 已创建: $URL"
+  # ---------- 6. HTTP 校验通过后才打 tag 并推送 ----------
+  git tag "$VERSION" 2>/dev/null || true
+  if git ls-remote --tags origin "refs/tags/$VERSION" | grep -q "refs/tags/$VERSION"; then
+    echo "✅ tag $VERSION 已在远端（随 Release 创建）"
+  else
+    git push origin "$VERSION"
+    echo "✅ tag $VERSION 已推送"
+  fi
 else
   echo "❌ 创建 Release 失败 (HTTP $HTTP_CODE):"
   head -c 500 /tmp/release_resp.json; echo ""
