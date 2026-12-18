@@ -3,6 +3,9 @@
   "narrator": "一位9岁左右男孩的清脆童声，发音清晰标准的美式英语，语调自然活泼、略带童趣，逐句朗读：",
   "girl": "一位9岁左右女孩的甜美清脆童声，发音清晰的美式英语，用角色扮演的语气朗读：",
   "clerk": "一位11岁左右男孩的童声，发音清晰的美式英语，用店员角色礼貌询问的语气朗读：",
+  "boy": "一位11岁左右男孩的声音，发音清晰标准的美式英语，语调自然活泼，像和同学聊天一样说话：",
+  "dad": "一位温和稳重的年轻爸爸声音，发音清晰标准的美式英语，用爸爸对孩子说话的语气朗读：",
+  "man": "一位友善自然的成年男士声音，发音清晰标准的美式英语，用日常礼貌交谈的语气朗读：",
   "mom": "一位温柔亲切的年轻妈妈声音，发音清晰标准的美式英语，用妈妈对孩子说话的语气朗读：",
   "teacher": "一位温和友善的年轻老师声音，发音清晰标准的美式英语，用老师上课时清楚温和的语气朗读："
  },
@@ -2410,7 +2413,7 @@
   },
   {
    "file": "assets/audio/u011_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "See you later, Jen.",
    "src_text": "unit11 dialogue2 (Tom)"
   },
@@ -2572,7 +2575,7 @@
   },
   {
    "file": "assets/audio/u012_d2.mp3",
-   "voice": "clerk",
+   "voice": "man",
    "text": "Yes, it does. Five stops.",
    "src_text": "unit12 dialogue2"
   },
@@ -2962,25 +2965,25 @@
   },
   {
    "file": "assets/audio/u014_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Dad, why is the car moving by itself?",
    "src_text": "unit14 dialogue1"
   },
   {
    "file": "assets/audio/u014_d2.mp3",
-   "voice": "mom",
+   "voice": "dad",
    "text": "Because it's an automatic car. I just put it in D.",
    "src_text": "unit14 dialogue2"
   },
   {
    "file": "assets/audio/u014_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Cool! Can I sit in the front seat?",
    "src_text": "unit14 dialogue3"
   },
   {
    "file": "assets/audio/u014_d4.mp3",
-   "voice": "mom",
+   "voice": "dad",
    "text": "Sure, if you wear your seat belt.",
    "src_text": "unit14 dialogue4"
   },
@@ -3184,13 +3187,13 @@
   },
   {
    "file": "assets/audio/u015_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Dad, the light is red.",
    "src_text": "unit15 dialogue1 (officer)"
   },
   {
    "file": "assets/audio/u015_d2.mp3",
-   "voice": "mom",
+   "voice": "dad",
    "text": "Yes, we stop at red lights and go on green.",
    "src_text": "unit15 dialogue2 (Kate)"
   },
@@ -3592,13 +3595,13 @@
   },
   {
    "file": "assets/audio/u016_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "The G123 high-speed train, Mom.",
    "src_text": "unit16 dialogue2"
   },
   {
    "file": "assets/audio/u016_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "It arrives at 10:30.",
    "src_text": "unit16 dialogue3"
   },
@@ -3790,7 +3793,7 @@
   },
   {
    "file": "assets/audio/u017_d2.mp3",
-   "voice": "clerk",
+   "voice": "man",
    "text": "Okay. Here we go!",
    "src_text": "unit17 dialogue2"
   },
@@ -3802,7 +3805,7 @@
   },
   {
    "file": "assets/audio/u017_d4.mp3",
-   "voice": "clerk",
+   "voice": "man",
    "text": "Fifteen yuan.",
    "src_text": "unit17 dialogue4"
   },
@@ -4864,7 +4867,7 @@
   },
   {
    "file": "assets/audio/u023_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Tomato and egg noodles! Yum!",
    "src_text": "unit23 dialogue2"
   },
@@ -5032,7 +5035,7 @@
   },
   {
    "file": "assets/audio/u024_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Let's see if this rice is ready.",
    "src_text": "unit24 dialogue1"
   },
@@ -5200,19 +5203,19 @@
   },
   {
    "file": "assets/audio/u025_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Nowhere special. I played with Tom.",
    "src_text": "unit25 dialogue3"
   },
   {
    "file": "assets/audio/u025_d4.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "I'll have a bit more rice.",
    "src_text": "unit25 dialogue4"
   },
   {
    "file": "assets/audio/u025_d5.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Mmm. Watermelon!",
    "src_text": "unit25 dialogue5"
   },
@@ -5410,7 +5413,7 @@
   },
   {
    "file": "assets/audio/u026_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Yeah. The rest of you just sit and relax.",
    "src_text": "unit26 dialogue2 (Paul)"
   },
@@ -6244,19 +6247,19 @@
   },
   {
    "file": "assets/audio/u031_d1.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Now, for fifty-three dollars, what's the name of...",
    "src_text": "unit31 dialogue1 (game show host)"
   },
   {
    "file": "assets/audio/u031_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "That's boring.",
    "src_text": "unit31 dialogue2 (Tom)"
   },
   {
    "file": "assets/audio/u031_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "That's the end of the cartoon.",
    "src_text": "unit31 dialogue3 (news anchor)"
   },
@@ -6467,7 +6470,7 @@
   {
    "file": "assets/audio/u032_d1.mp3",
    "text": "I'd like to see that again.",
-   "voice": "clerk",
+   "voice": "boy",
    "src_text": "unit32 dialogue1"
   },
   {
@@ -6622,7 +6625,7 @@
   },
   {
    "file": "assets/audio/u033_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Don't worry, Mom. They'll be fine.",
    "src_text": "unit33 dialogue2"
   },
@@ -6634,7 +6637,7 @@
   },
   {
    "file": "assets/audio/u033_d4.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Sure. After the puzzle.",
    "src_text": "unit33 dialogue4"
   },
@@ -7828,7 +7831,7 @@
   },
   {
    "file": "assets/audio/u037_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Good Kitty.",
    "src_text": "unit37 dialogue2 (Tom)"
   },
@@ -7840,7 +7843,7 @@
   },
   {
    "file": "assets/audio/u037_d4.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Come on Kitty, get the string.",
    "src_text": "unit37 dialogue4 (Tom)"
   },
@@ -8026,7 +8029,7 @@
   },
   {
    "file": "assets/audio/u038_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Here, Blackie. Come on, boy.",
    "src_text": "unit38 dialogue1 (owner)"
   },
@@ -8038,7 +8041,7 @@
   },
   {
    "file": "assets/audio/u038_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Go get it!",
    "src_text": "unit38 dialogue3 (owner)"
   },
@@ -8758,25 +8761,25 @@
   },
   {
    "file": "assets/audio/u042_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Is the car fixed yet, Dad?",
    "src_text": "unit42 dialogue1"
   },
   {
    "file": "assets/audio/u042_d2.mp3",
-   "voice": "mom",
+   "voice": "dad",
    "text": "The mechanic says it will be ready tomorrow.",
    "src_text": "unit42 dialogue2"
   },
   {
    "file": "assets/audio/u042_d3.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Your car is ready, sir.",
    "src_text": "unit42 dialogue3"
   },
   {
    "file": "assets/audio/u042_d4.mp3",
-   "voice": "mom",
+   "voice": "dad",
    "text": "Great. I'll pay by phone.",
    "src_text": "unit42 dialogue4"
   },
@@ -8956,19 +8959,19 @@
   },
   {
    "file": "assets/audio/u043_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Dad, the tire is flat!",
    "src_text": "unit43 dialogue1"
   },
   {
    "file": "assets/audio/u043_d2.mp3",
-   "voice": "mom",
+   "voice": "dad",
    "text": "Don't worry. I'll call for help.",
    "src_text": "unit43 dialogue2"
   },
   {
    "file": "assets/audio/u043_d3.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "I'll put on the spare tire for you.",
    "src_text": "unit43 dialogue3"
   },
@@ -9136,7 +9139,7 @@
   },
   {
    "file": "assets/audio/u044_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Good!",
    "src_text": "unit44 dialogue1 (Man)"
   },
@@ -9316,7 +9319,7 @@
   },
   {
    "file": "assets/audio/u045_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Let's put our books on it!",
    "src_text": "unit45 dialogue2"
   },
@@ -9917,7 +9920,7 @@
   {
    "file": "assets/audio/u048_d2.mp3",
    "text": "Here's 30.",
-   "voice": "mom",
+   "voice": "boy",
    "src_text": "unit48 dialogue2"
   },
   {
@@ -9935,7 +9938,7 @@
   {
    "file": "assets/audio/u048_d5.mp3",
    "text": "Thanks. Bye.",
-   "voice": "mom",
+   "voice": "boy",
    "src_text": "unit48 dialogue5"
   },
   {
@@ -10115,7 +10118,7 @@
   {
    "file": "assets/audio/u049_d2.mp3",
    "text": "That's us. Come on, Tom!",
-   "voice": "mom",
+   "voice": "dad",
    "src_text": "unit49 dialogue2"
   },
   {
@@ -10282,7 +10285,7 @@
   },
   {
    "file": "assets/audio/u050_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Oops. Mom, where is the ATM?",
    "src_text": "unit50 dialogue1 (Kate)"
   },
@@ -10684,7 +10687,7 @@
   },
   {
    "file": "assets/audio/u052_d5.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Could I speak with Mike?",
    "src_text": "unit52 dialogue5 (Caller)"
   },
@@ -10696,7 +10699,7 @@
   },
   {
    "file": "assets/audio/u052_d7.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Ooops! Sorry!",
    "src_text": "unit52 dialogue7 (Caller)"
   },
@@ -10876,7 +10879,7 @@
   },
   {
    "file": "assets/audio/u053_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Can I speak to Leo, please?",
    "src_text": "unit53 dialogue1 (Alex)"
   },
@@ -10888,7 +10891,7 @@
   },
   {
    "file": "assets/audio/u053_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "This is Tom, Leo's classmate. Could you please take a message for him?",
    "src_text": "unit53 dialogue3 (Alex)"
   },
@@ -10900,7 +10903,7 @@
   },
   {
    "file": "assets/audio/u053_d5.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "It's Tom. Tom Wang.",
    "src_text": "unit53 dialogue5 (Alex)"
   },
@@ -10912,7 +10915,7 @@
   },
   {
    "file": "assets/audio/u053_d7.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Sure. That's T-O-M W-A-N-G.",
    "src_text": "unit53 dialogue7 (Alex)"
   },
@@ -10924,7 +10927,7 @@
   },
   {
    "file": "assets/audio/u053_d9.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "It's 138-1234-5678. Could you ask him to give me a call, please? Thanks.",
    "src_text": "unit53 dialogue9 (Alex)"
   },
@@ -11776,19 +11779,19 @@
   },
   {
    "file": "assets/audio/u058_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Here you go, Leo. Happy birthday.",
    "src_text": "unit58 dialogue1 (Alex)"
   },
   {
    "file": "assets/audio/u058_d2.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Thanks, Tom. Come on in.",
    "src_text": "unit58 dialogue2 (Leo)"
   },
   {
    "file": "assets/audio/u058_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Hey, I've been wanting this toy car. Thanks!",
    "src_text": "unit58 dialogue3 (Leo)"
   },
@@ -11956,7 +11959,7 @@
   },
   {
    "file": "assets/audio/u059_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Hi, Grandpa.",
    "src_text": "unit59 dialogue1"
   },
@@ -11968,19 +11971,19 @@
   },
   {
    "file": "assets/audio/u059_d3.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Hi Tom, Jenny. Glad you could come.",
    "src_text": "unit59 dialogue3 (Dan)"
   },
   {
    "file": "assets/audio/u059_d4.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "We brought you some tea and fruit.",
    "src_text": "unit59 dialogue4"
   },
   {
    "file": "assets/audio/u059_d5.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Thanks! You didn't have to bring anything.",
    "src_text": "unit59 dialogue5"
   },
@@ -11992,13 +11995,13 @@
   },
   {
    "file": "assets/audio/u059_d7.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Thanks, Grandpa. Great dinner!",
    "src_text": "unit59 dialogue7"
   },
   {
    "file": "assets/audio/u059_d8.mp3",
-   "voice": "teacher",
+   "voice": "man",
    "text": "Glad you could come. See you soon!",
    "src_text": "unit59 dialogue8"
   },
@@ -12196,7 +12199,7 @@
   },
   {
    "file": "assets/audio/u060_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Mom, can we watch the cartoon movie?",
    "src_text": "unit60 dialogue1"
   },
@@ -12646,7 +12649,7 @@
   },
   {
    "file": "assets/audio/u062_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Hi, Jenny! Good morning!",
    "src_text": "unit62 dialogue3 (Friend)"
   },
@@ -12796,7 +12799,7 @@
   },
   {
    "file": "assets/audio/u063_d4.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "The bell is ringing! Let's go out to play.",
    "src_text": "unit63 dialogue4 (Friend)"
   },
@@ -13138,7 +13141,7 @@
   },
   {
    "file": "assets/audio/u065_d1.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Let's play on the slide!",
    "src_text": "unit65 dialogue1 (Friend)"
   },
@@ -13150,7 +13153,7 @@
   },
   {
    "file": "assets/audio/u065_d3.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "OK, your turn now!",
    "src_text": "unit65 dialogue3 (Friend)"
   },
@@ -13162,7 +13165,7 @@
   },
   {
    "file": "assets/audio/u065_d5.mp3",
-   "voice": "clerk",
+   "voice": "boy",
    "text": "Sure! Let's go!",
    "src_text": "unit65 dialogue5 (Friend)"
   },
@@ -13775,7 +13778,7 @@
   {
    "file": "assets/audio/u069_d1.mp3",
    "text": "Happy birthday, Jenny!",
-   "voice": "clerk",
+   "voice": "boy",
    "src_text": "unit69 dialogue1"
   },
   {
@@ -13787,7 +13790,7 @@
   {
    "file": "assets/audio/u069_d3.mp3",
    "text": "This is for you.",
-   "voice": "girl",
+   "voice": "boy",
    "src_text": "unit69 dialogue3"
   },
   {
@@ -13949,7 +13952,7 @@
   {
    "file": "assets/audio/u070_d1.mp3",
    "text": "Does it hurt, Jenny?",
-   "voice": "teacher",
+   "voice": "man",
    "src_text": "unit70 dialogue1"
   },
   {
@@ -13967,7 +13970,7 @@
   {
    "file": "assets/audio/u070_d4.mp3",
    "text": "Open your mouth and say 'Ah.'",
-   "voice": "teacher",
+   "voice": "man",
    "src_text": "unit70 dialogue4"
   },
   {
@@ -13979,7 +13982,7 @@
   {
    "file": "assets/audio/u070_d6.mp3",
    "text": "Great job! Here's a sticker for you.",
-   "voice": "teacher",
+   "voice": "man",
    "src_text": "unit70 dialogue6"
   },
   {
@@ -14309,7 +14312,7 @@
   {
    "file": "assets/audio/u072_d3.mp3",
    "text": "Let's play hide-and-seek!",
-   "voice": "clerk",
+   "voice": "boy",
    "src_text": "unit72 dialogue3"
   },
   {

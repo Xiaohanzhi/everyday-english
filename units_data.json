@@ -2845,7 +2845,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "See you later, Jen.",
      "zh": "回头见，珍。"
     }
@@ -3079,7 +3079,7 @@
     },
     {
      "speaker": "Driver",
-     "role": "clerk",
+     "role": "man",
      "en": "Yes, it does. Five stops.",
      "zh": "是的，五站就到。"
     },
@@ -3501,25 +3501,25 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Dad, why is the car moving by itself?",
      "zh": "爸爸，车怎么会自己走？"
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "Because it's an automatic car. I just put it in D.",
      "zh": "因为这是自动挡汽车，我只要挂到 D 挡。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Cool! Can I sit in the front seat?",
      "zh": "好酷！我能坐前排吗？"
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "Sure, if you wear your seat belt.",
      "zh": "可以，但要系好安全带。"
     }
@@ -3904,13 +3904,13 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Dad, the light is red.",
      "zh": "爸爸，红灯亮了。"
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "Yes, we stop at red lights and go on green.",
      "zh": "对，红灯停、绿灯行。"
     }
@@ -4121,13 +4121,13 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "The G123 high-speed train, Mom.",
      "zh": "G123 次高铁，妈妈。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "It arrives at 10:30.",
      "zh": "十点半到站。"
     }
@@ -4304,7 +4304,7 @@
     },
     {
      "speaker": "Driver",
-     "role": "clerk",
+     "role": "man",
      "en": "Okay. Here we go!",
      "zh": "好的，出发！"
     },
@@ -4316,7 +4316,7 @@
     },
     {
      "speaker": "Driver",
-     "role": "clerk",
+     "role": "man",
      "en": "Fifteen yuan.",
      "zh": "十五元。"
     },
@@ -5558,7 +5558,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Tomato and egg noodles! Yum!",
      "zh": "番茄鸡蛋面！真香！"
     }
@@ -5735,7 +5735,7 @@
    "dialogue": [
     {
      "speaker": "Paul",
-     "role": "clerk",
+     "role": "boy",
      "en": "Let's see if this rice is ready.",
      "zh": "看看这锅饭好了没。"
     },
@@ -5964,19 +5964,19 @@
     },
     {
      "speaker": "Paul",
-     "role": "clerk",
+     "role": "boy",
      "en": "Nowhere special. I played with Tom.",
      "zh": "没去哪儿，我和汤姆玩了。"
     },
     {
      "speaker": "Paul",
-     "role": "clerk",
+     "role": "boy",
      "en": "I'll have a bit more rice.",
      "zh": "我再添点米饭。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Mmm. Watermelon!",
      "zh": "嗯，西瓜！"
     },
@@ -6194,7 +6194,7 @@
     },
     {
      "speaker": "Paul",
-     "role": "clerk",
+     "role": "boy",
      "en": "Yeah. The rest of you just sit and relax.",
      "zh": "对，你们其他人坐着歇会儿吧。"
     }
@@ -7211,19 +7211,19 @@
    "dialogue": [
     {
      "speaker": "TV",
-     "role": "teacher",
+     "role": "man",
      "en": "Now, for fifty-three dollars, what's the name of...",
      "zh": "现在，五十三美元奖金，请问……叫什么名字？"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "That's boring.",
      "zh": "真无聊。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "That's the end of the cartoon.",
      "zh": "动画片放完了。"
     }
@@ -7414,7 +7414,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "I'd like to see that again.",
      "zh": "我想再看一遍那段。"
     }
@@ -7620,7 +7620,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Don't worry, Mom. They'll be fine.",
      "zh": "别担心，妈妈。他们会很乖的。"
     },
@@ -7632,7 +7632,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Sure. After the puzzle.",
      "zh": "可以，拼完拼图就看。"
     }
@@ -8842,7 +8842,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Good Kitty.",
      "zh": "乖猫咪。"
     },
@@ -8854,7 +8854,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Come on Kitty, get the string.",
      "zh": "来吧猫咪，抓绳子。"
     }
@@ -9080,7 +9080,7 @@
    "dialogue": [
     {
      "speaker": "owner",
-     "role": "clerk",
+     "role": "boy",
      "en": "Here, Blackie. Come on, boy.",
      "zh": "来，布雷基，过来，小家伙。"
     },
@@ -9092,7 +9092,7 @@
     },
     {
      "speaker": "owner",
-     "role": "clerk",
+     "role": "boy",
      "en": "Go get it!",
      "zh": "去把它捡回来！"
     }
@@ -9895,25 +9895,25 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Is the car fixed yet, Dad?",
      "zh": "爸爸，车修好了吗？"
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "The mechanic says it will be ready tomorrow.",
      "zh": "技师说明天就能修好。"
     },
     {
      "speaker": "Mechanic",
-     "role": "teacher",
+     "role": "man",
      "en": "Your car is ready, sir.",
      "zh": "先生，您的车修好了。"
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "Great. I'll pay by phone.",
      "zh": "太好了，我用手机付款。"
     }
@@ -10107,19 +10107,19 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Dad, the tire is flat!",
      "zh": "爸爸，轮胎瘪了！"
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "Don't worry. I'll call for help.",
      "zh": "别担心，我叫救援。"
     },
     {
      "speaker": "Mechanic",
-     "role": "teacher",
+     "role": "man",
      "en": "I'll put on the spare tire for you.",
      "zh": "我来给你换上备胎。"
     }
@@ -10326,7 +10326,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Good!",
      "zh": "太好了！"
     },
@@ -10543,7 +10543,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Let's put our books on it!",
      "zh": "我们把书放上去吧！"
     }
@@ -11204,7 +11204,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "mom",
+     "role": "boy",
      "en": "Here's 30.",
      "zh": "这是 30 元。"
     },
@@ -11222,7 +11222,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "mom",
+     "role": "boy",
      "en": "Thanks. Bye.",
      "zh": "谢谢，再见。"
     }
@@ -11417,7 +11417,7 @@
     },
     {
      "speaker": "Dad",
-     "role": "mom",
+     "role": "dad",
      "en": "That's us. Come on, Tom!",
      "zh": "到我们了。走吧，汤姆！"
     },
@@ -11665,7 +11665,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Oops. Mom, where is the ATM?",
      "zh": "哎呀，妈妈，ATM 机在哪里？"
     }
@@ -12087,7 +12087,7 @@
     },
     {
      "speaker": "Man",
-     "role": "teacher",
+     "role": "man",
      "en": "Could I speak with Mike?",
      "zh": "请问迈克在吗？"
     },
@@ -12099,7 +12099,7 @@
     },
     {
      "speaker": "Man",
-     "role": "teacher",
+     "role": "man",
      "en": "Ooops! Sorry!",
      "zh": "哎呀！对不起！"
     }
@@ -12278,7 +12278,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Can I speak to Leo, please?",
      "zh": "请问利奥在吗？"
     },
@@ -12290,7 +12290,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "This is Tom, Leo's classmate. Could you please take a message for him?",
      "zh": "我是汤姆，利奥的同学。你能帮我带个口信吗？"
     },
@@ -12302,7 +12302,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "It's Tom. Tom Wang.",
      "zh": "我叫汤姆。汤姆·王。"
     },
@@ -12314,7 +12314,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Sure. That's T-O-M W-A-N-G.",
      "zh": "好的。T-O-M W-A-N-G。"
     },
@@ -12326,7 +12326,7 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "It's 138-1234-5678. Could you ask him to give me a call, please? Thanks.",
      "zh": "138-1234-5678。请让他给我回个电话，谢谢。"
     }
@@ -13358,19 +13358,19 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Here you go, Leo. Happy birthday.",
      "zh": "给你，利奥。生日快乐！"
     },
     {
      "speaker": "Leo",
-     "role": "clerk",
+     "role": "boy",
      "en": "Thanks, Tom. Come on in.",
      "zh": "谢谢你，汤姆。快进来。"
     },
     {
      "speaker": "Leo",
-     "role": "clerk",
+     "role": "boy",
      "en": "Hey, I've been wanting this toy car. Thanks!",
      "zh": "嘿，我正想要这辆玩具车呢。谢谢！"
     }
@@ -13600,7 +13600,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Hi, Grandpa.",
      "zh": "嗨，爷爷。"
     },
@@ -13612,19 +13612,19 @@
     },
     {
      "speaker": "Grandpa",
-     "role": "teacher",
+     "role": "man",
      "en": "Hi Tom, Jenny. Glad you could come.",
      "zh": "嗨，汤姆，珍妮。很高兴你们能来。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "We brought you some tea and fruit.",
      "zh": "我们给你带了茶叶和水果。"
     },
     {
      "speaker": "Grandpa",
-     "role": "teacher",
+     "role": "man",
      "en": "Thanks! You didn't have to bring anything.",
      "zh": "谢谢！你们不用带东西的。"
     },
@@ -13636,13 +13636,13 @@
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Thanks, Grandpa. Great dinner!",
      "zh": "谢谢，爷爷。晚餐真棒！"
     },
     {
      "speaker": "Grandpa",
-     "role": "teacher",
+     "role": "man",
      "en": "Glad you could come. See you soon!",
      "zh": "很高兴你们来。回头见！"
     }
@@ -13847,7 +13847,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "boy",
      "en": "Mom, can we watch the cartoon movie?",
      "zh": "妈妈，我们能看那部动画片吗？"
     },
@@ -14214,7 +14214,7 @@
     },
     {
      "speaker": "Friend",
-     "role": "clerk",
+     "role": "boy",
      "en": "Hi, Jenny! Good morning!",
      "zh": "嗨，珍妮！早上好！"
     },
@@ -14412,7 +14412,7 @@
     },
     {
      "speaker": "Friend",
-     "role": "clerk",
+     "role": "boy",
      "en": "The bell is ringing! Let's go out to play.",
      "zh": "铃响了！我们出去玩吧。"
     },
@@ -14817,7 +14817,7 @@
    "dialogue": [
     {
      "speaker": "Friend",
-     "role": "clerk",
+     "role": "boy",
      "en": "Let's play on the slide!",
      "zh": "我们去玩滑梯吧！"
     },
@@ -14829,7 +14829,7 @@
     },
     {
      "speaker": "Friend",
-     "role": "clerk",
+     "role": "boy",
      "en": "OK, your turn now!",
      "zh": "好，现在轮到你啦！"
     },
@@ -14841,7 +14841,7 @@
     },
     {
      "speaker": "Friend",
-     "role": "clerk",
+     "role": "boy",
      "en": "Sure! Let's go!",
      "zh": "当然！走吧！"
     }
@@ -15598,7 +15598,7 @@
    "dialogue": [
     {
      "speaker": "Friends",
-     "role": "clerk",
+     "role": "boy",
      "en": "Happy birthday, Jenny!",
      "zh": "生日快乐，珍妮！"
     },
@@ -15610,7 +15610,7 @@
     },
     {
      "speaker": "Friend",
-     "role": "girl",
+     "role": "boy",
      "en": "This is for you.",
      "zh": "这是送给你的。"
     },
@@ -15803,7 +15803,7 @@
    "dialogue": [
     {
      "speaker": "Doctor",
-     "role": "teacher",
+     "role": "man",
      "en": "Does it hurt, Jenny?",
      "zh": "疼吗，珍妮？"
     },
@@ -15821,7 +15821,7 @@
     },
     {
      "speaker": "Doctor",
-     "role": "teacher",
+     "role": "man",
      "en": "Open your mouth and say 'Ah.'",
      "zh": "张开嘴，说“啊”。"
     },
@@ -15833,7 +15833,7 @@
     },
     {
      "speaker": "Doctor",
-     "role": "teacher",
+     "role": "man",
      "en": "Great job! Here's a sticker for you.",
      "zh": "真棒！这张贴纸送给你。"
     }
@@ -16237,7 +16237,7 @@
     },
     {
      "speaker": "Friend",
-     "role": "clerk",
+     "role": "boy",
      "en": "Let's play hide-and-seek!",
      "zh": "我们来玩捉迷藏吧！"
     },
