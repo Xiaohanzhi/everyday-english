@@ -11198,31 +11198,31 @@
    "dialogue": [
     {
      "speaker": "Cashier",
-     "role": "mom",
+     "role": "clerk",
      "en": "That'll be 23 yuan.",
      "zh": "一共 23 元。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Here's 30.",
      "zh": "这是 30 元。"
     },
     {
      "speaker": "Cashier",
-     "role": "mom",
+     "role": "clerk",
      "en": "23, 24, 25 and 5 makes 30.",
      "zh": "23，24，25，再加 5 块凑够 30。"
     },
     {
      "speaker": "Cashier",
-     "role": "mom",
+     "role": "clerk",
      "en": "Here's your change and your receipt.",
      "zh": "这是找零和小票。"
     },
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Thanks. Bye.",
      "zh": "谢谢，再见。"
     }
@@ -11411,19 +11411,19 @@
    "dialogue": [
     {
      "speaker": "Teller",
-     "role": "mom",
+     "role": "clerk",
      "en": "Number 32, please go to Counter 3.",
      "zh": "32 号，请到 3 号柜台。"
     },
     {
      "speaker": "Dad",
-     "role": "clerk",
+     "role": "mom",
      "en": "That's us. Come on, Tom!",
      "zh": "到我们了。走吧，汤姆！"
     },
     {
      "speaker": "Teller",
-     "role": "mom",
+     "role": "clerk",
      "en": "Thanks. Have a nice day!",
      "zh": "谢谢。祝您愉快！"
     }
@@ -11847,7 +11847,7 @@
     },
     {
      "speaker": "Kate",
-     "role": "clerk",
+     "role": "girl",
      "en": "Hello?",
      "zh": "喂？"
     },
@@ -11859,7 +11859,7 @@
     },
     {
      "speaker": "Kate",
-     "role": "clerk",
+     "role": "girl",
      "en": "Sure! That sounds fun!",
      "zh": "好啊！听起来真有趣！"
     }
@@ -12709,7 +12709,7 @@
    "dialogue": [
     {
      "speaker": "Tom",
-     "role": "clerk",
+     "role": "narrator",
      "en": "I can't answer the phone right now. Please leave a message.",
      "zh": "我现在不能接电话，请留言。"
     },
@@ -12720,8 +12720,8 @@
      "zh": "汤姆，我是珍妮。请给我回电话，我们一起打篮球吧！"
     },
     {
-     "speaker": "Tom",
-     "role": "clerk",
+     "speaker": "Jenny",
+     "role": "girl",
      "en": "I don't need that anymore.",
      "zh": "不再需要这条留言了。"
     }
@@ -13130,14 +13130,14 @@
    ],
    "dialogue": [
     {
-     "speaker": "Alex",
-     "role": "clerk",
+     "speaker": "Mom",
+     "role": "mom",
      "en": "I hope Grandma likes the picture!",
      "zh": "希望奶奶喜欢这幅画！"
     },
     {
      "speaker": "Clerk",
-     "role": "mom",
+     "role": "clerk",
      "en": "Where do you want to send it?",
      "zh": "您要寄到哪里？"
     },
@@ -13149,7 +13149,7 @@
     },
     {
      "speaker": "Clerk",
-     "role": "mom",
+     "role": "clerk",
      "en": "It's 10 yuan, please.",
      "zh": "10 元。"
     },
@@ -13952,7 +13952,7 @@
     },
     {
      "speaker": "Clerk",
-     "role": "teacher",
+     "role": "clerk",
      "en": "For here or to go?",
      "zh": "在这儿吃还是带走？"
     },
@@ -13964,7 +13964,7 @@
     },
     {
      "speaker": "Clerk",
-     "role": "teacher",
+     "role": "clerk",
      "en": "That'll be twenty-eight yuan.",
      "zh": "一共二十八元。"
     },
@@ -14208,7 +14208,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Bye, sweetie! Be good at school.",
      "zh": "再见，宝贝！在学校要乖哦。"
     },
@@ -14394,7 +14394,7 @@
    "dialogue": [
     {
      "speaker": "Teacher",
-     "role": "clerk",
+     "role": "teacher",
      "en": "Good morning, class. Open your books, please.",
      "zh": "同学们早上好。请打开课本。"
     },
@@ -14406,7 +14406,7 @@
     },
     {
      "speaker": "Teacher",
-     "role": "clerk",
+     "role": "teacher",
      "en": "Yes, of course.",
      "zh": "当然可以。"
     },
@@ -14604,7 +14604,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Yes, you can. Be careful!",
      "zh": "可以，小心一点！"
     },
@@ -14616,7 +14616,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Let's get some fruit, too.",
      "zh": "我们再买点水果吧。"
     },
@@ -15011,7 +15011,7 @@
    "dialogue": [
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Put your toys away, please.",
      "zh": "请把玩具收好。"
     },
@@ -15029,7 +15029,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "They go in the box.",
      "zh": "放进那个盒子里。"
     },
@@ -15041,7 +15041,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Good job!",
      "zh": "真棒！"
     }
@@ -15217,7 +15217,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "OK. Which story do you want?",
      "zh": "好啊，你想听哪个故事？"
     },
@@ -15229,7 +15229,7 @@
     },
     {
      "speaker": "Mom",
-     "role": "clerk",
+     "role": "mom",
      "en": "Goodnight, sweetie.",
      "zh": "晚安，宝贝。"
     },

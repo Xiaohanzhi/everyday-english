@@ -5194,7 +5194,7 @@
   },
   {
    "file": "assets/audio/u025_d2.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "So, where did you go today?",
    "src_text": "unit25 dialogue2 (家人)"
   },
@@ -6244,7 +6244,7 @@
   },
   {
    "file": "assets/audio/u031_d1.mp3",
-   "voice": "clerk",
+   "voice": "teacher",
    "text": "Now, for fifty-three dollars, what's the name of...",
    "src_text": "unit31 dialogue1 (game show host)"
   },
@@ -6616,7 +6616,7 @@
   },
   {
    "file": "assets/audio/u033_d1.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Bye, kids. Be good!",
    "src_text": "unit33 dialogue1 (Tom's aunt)"
   },
@@ -6814,13 +6814,13 @@
   },
   {
    "file": "assets/audio/u034_d1.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Goodnight, Jen.",
    "src_text": "unit34 dialogue1 (Jenny's parents)"
   },
   {
    "file": "assets/audio/u034_d2.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Goodnight, Mom, Dad.",
    "src_text": "unit34 dialogue2 (Jenny)"
   },
@@ -7384,7 +7384,7 @@
   },
   {
    "file": "assets/audio/u036_d1.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Yecch! This cucumber is mushy.",
    "src_text": "unit36 dialogue1 (Dan)"
   },
@@ -9142,7 +9142,7 @@
   },
   {
    "file": "assets/audio/u044_d2.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "It worked.",
    "src_text": "unit44 dialogue2 (Woman)"
   },
@@ -9911,31 +9911,31 @@
   {
    "file": "assets/audio/u048_d1.mp3",
    "text": "That'll be 23 yuan.",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit48 dialogue1"
   },
   {
    "file": "assets/audio/u048_d2.mp3",
    "text": "Here's 30.",
-   "voice": "clerk",
+   "voice": "mom",
    "src_text": "unit48 dialogue2"
   },
   {
    "file": "assets/audio/u048_d3.mp3",
    "text": "23, 24, 25 and 5 makes 30.",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit48 dialogue3"
   },
   {
    "file": "assets/audio/u048_d4.mp3",
    "text": "Here's your change and your receipt.",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit48 dialogue4"
   },
   {
    "file": "assets/audio/u048_d5.mp3",
    "text": "Thanks. Bye.",
-   "voice": "clerk",
+   "voice": "mom",
    "src_text": "unit48 dialogue5"
   },
   {
@@ -10109,19 +10109,19 @@
   {
    "file": "assets/audio/u049_d1.mp3",
    "text": "Number 32, please go to Counter 3.",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit49 dialogue1"
   },
   {
    "file": "assets/audio/u049_d2.mp3",
    "text": "That's us. Come on, Tom!",
-   "voice": "clerk",
+   "voice": "mom",
    "src_text": "unit49 dialogue2"
   },
   {
    "file": "assets/audio/u049_d3.mp3",
    "text": "Thanks. Have a nice day!",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit49 dialogue3"
   },
   {
@@ -10504,7 +10504,7 @@
   },
   {
    "file": "assets/audio/u051_d2.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Hello?",
    "src_text": "unit51 dialogue2 (Kate)"
   },
@@ -10516,7 +10516,7 @@
   },
   {
    "file": "assets/audio/u051_d4.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Sure! That sounds fun!",
    "src_text": "unit51 dialogue4"
   },
@@ -10660,7 +10660,7 @@
   },
   {
    "file": "assets/audio/u052_d1.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Hello?",
    "src_text": "unit52 dialogue1 (Kate)"
   },
@@ -10678,25 +10678,25 @@
   },
   {
    "file": "assets/audio/u052_d4.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "I'd love to, Jenny. When?",
    "src_text": "unit52 dialogue4 (Kate)"
   },
   {
    "file": "assets/audio/u052_d5.mp3",
-   "voice": "clerk",
+   "voice": "teacher",
    "text": "Could I speak with Mike?",
    "src_text": "unit52 dialogue5 (Caller)"
   },
   {
    "file": "assets/audio/u052_d6.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "I'm sorry. There's no one here by that name. You've got the wrong number.",
    "src_text": "unit52 dialogue6 (Kate)"
   },
   {
    "file": "assets/audio/u052_d7.mp3",
-   "voice": "clerk",
+   "voice": "teacher",
    "text": "Ooops! Sorry!",
    "src_text": "unit52 dialogue7 (Caller)"
   },
@@ -10882,7 +10882,7 @@
   },
   {
    "file": "assets/audio/u053_d2.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "I'm sorry, but he's not here right now.",
    "src_text": "unit53 dialogue2 (Woman)"
   },
@@ -10894,7 +10894,7 @@
   },
   {
    "file": "assets/audio/u053_d4.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Sure. I'm sorry. I didn't catch your name.",
    "src_text": "unit53 dialogue4 (Woman)"
   },
@@ -10906,7 +10906,7 @@
   },
   {
    "file": "assets/audio/u053_d6.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Could you spell that out, please?",
    "src_text": "unit53 dialogue6 (Woman)"
   },
@@ -11068,7 +11068,7 @@
   },
   {
    "file": "assets/audio/u054_d1.mp3",
-   "voice": "clerk",
+   "voice": "girl",
    "text": "Hello!",
    "src_text": "unit54 dialogue1 (Pam)"
   },
@@ -11225,7 +11225,7 @@
   {
    "file": "assets/audio/u055_d1.mp3",
    "text": "I can't answer the phone right now. Please leave a message.",
-   "voice": "clerk",
+   "voice": "narrator",
    "src_text": "unit55 dialogue1"
   },
   {
@@ -11237,7 +11237,7 @@
   {
    "file": "assets/audio/u055_d3.mp3",
    "text": "I don't need that anymore.",
-   "voice": "clerk",
+   "voice": "girl",
    "src_text": "unit55 dialogue3"
   },
   {
@@ -11555,13 +11555,13 @@
   {
    "file": "assets/audio/u057_d1.mp3",
    "text": "I hope Grandma likes the picture!",
-   "voice": "clerk",
+   "voice": "mom",
    "src_text": "unit57 dialogue1"
   },
   {
    "file": "assets/audio/u057_d2.mp3",
    "text": "Where do you want to send it?",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit57 dialogue2"
   },
   {
@@ -11573,7 +11573,7 @@
   {
    "file": "assets/audio/u057_d4.mp3",
    "text": "It's 10 yuan, please.",
-   "voice": "mom",
+   "voice": "clerk",
    "src_text": "unit57 dialogue4"
   },
   {
@@ -11968,7 +11968,7 @@
   },
   {
    "file": "assets/audio/u059_d3.mp3",
-   "voice": "clerk",
+   "voice": "teacher",
    "text": "Hi Tom, Jenny. Glad you could come.",
    "src_text": "unit59 dialogue3 (Dan)"
   },
@@ -12412,7 +12412,7 @@
   },
   {
    "file": "assets/audio/u061_d4.mp3",
-   "voice": "teacher",
+   "voice": "clerk",
    "text": "That'll be twenty-eight yuan.",
    "src_text": "unit61 dialogue4 (Clerk)"
   },
@@ -12640,7 +12640,7 @@
   },
   {
    "file": "assets/audio/u062_d2.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Bye, sweetie! Be good at school.",
    "src_text": "unit62 dialogue2 (Mom)"
   },
@@ -12778,7 +12778,7 @@
   },
   {
    "file": "assets/audio/u063_d1.mp3",
-   "voice": "clerk",
+   "voice": "teacher",
    "text": "Good morning, class. Open your books, please.",
    "src_text": "unit63 dialogue1 (Teacher)"
   },
@@ -12790,7 +12790,7 @@
   },
   {
    "file": "assets/audio/u063_d3.mp3",
-   "voice": "clerk",
+   "voice": "teacher",
    "text": "Yes, of course.",
    "src_text": "unit63 dialogue3 (Teacher)"
   },
@@ -12958,7 +12958,7 @@
   },
   {
    "file": "assets/audio/u064_d2.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Yes, you can. Be careful!",
    "src_text": "unit64 dialogue2 (Mom)"
   },
@@ -12970,7 +12970,7 @@
   },
   {
    "file": "assets/audio/u064_d4.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Let's get some fruit, too.",
    "src_text": "unit64 dialogue4 (Mom)"
   },
@@ -13294,7 +13294,7 @@
   },
   {
    "file": "assets/audio/u066_d1.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Put your toys away, please.",
    "src_text": "unit66 dialogue1 (Mom)"
   },
@@ -13312,7 +13312,7 @@
   },
   {
    "file": "assets/audio/u066_d4.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "They go in the box.",
    "src_text": "unit66 dialogue4 (Mom)"
   },
@@ -13324,7 +13324,7 @@
   },
   {
    "file": "assets/audio/u066_d6.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Good job!",
    "src_text": "unit66 dialogue6 (Mom)"
   },
@@ -13462,7 +13462,7 @@
   },
   {
    "file": "assets/audio/u067_d2.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "OK. Which story do you want?",
    "src_text": "unit67 dialogue2 (Mom)"
   },
@@ -13474,7 +13474,7 @@
   },
   {
    "file": "assets/audio/u067_d4.mp3",
-   "voice": "clerk",
+   "voice": "mom",
    "text": "Goodnight, sweetie.",
    "src_text": "unit67 dialogue4 (Mom)"
   },
