@@ -6641,7 +6641,7 @@
   {
    "file": "assets/audio/u033_s1.mp3",
    "voice": "narrator",
-   "text": "Tom took care of his little sister and brother while Mom went out.",
+   "text": "Tom babysat his little sister and brother while Mom went out.",
    "src_text": "unit33 step1"
   },
   {
@@ -11590,7 +11590,7 @@
   },
   {
    "file": "assets/audio/u057_s10.mp3",
-   "text": "He gives me a receipt and a tracking number.",
+   "text": "She gives me a receipt and a tracking number.",
    "voice": "narrator",
    "src_text": "unit57 step10"
   },
@@ -11626,7 +11626,7 @@
   },
   {
    "file": "assets/audio/u057_s7.mp3",
-   "text": "He asks me where I want to send it...",
+   "text": "She asks me where I want to send it...",
    "voice": "narrator",
    "src_text": "unit57 step7"
   },
@@ -12437,7 +12437,7 @@
   {
    "file": "assets/audio/u061_s3.mp3",
    "voice": "narrator",
-   "text": "The clerk put the food on her tray, and Jenny paid her.",
+   "text": "The clerk put the food on her tray, and Jenny paid him.",
    "src_text": "unit61 step3"
   },
   {

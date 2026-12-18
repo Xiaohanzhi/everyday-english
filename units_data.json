@@ -1558,8 +1558,8 @@
      "zh": "中国孩子上学也常穿校服。可以说 school uniform（校服）。"
     }
    ],
-   "en": "Getting Dressed – A Woman",
-   "zh": "穿衣—女士",
+   "en": "Getting Dressed – A Girl",
+   "zh": "穿衣—小女孩",
    "family": [
     {
      "parent": {
@@ -7452,13 +7452,13 @@
    "img": "assets/img/unit33.jpg",
    "grammar": "Simple Past",
    "grammarNote": {
-    "en": "The simple past tense describes completed actions in the past. Many verbs here are irregular: take care of→took care of, draw→drew, put→put, read→read, take→took. / 一般过去时描述过去已完成的动作。本单元很多动词是不规则的：take care of→took care of、draw→drew、put→put、read→read、take→took。",
+    "en": "The simple past tense describes completed actions in the past. Many verbs here are irregular: babysit→babysat, tell→told, draw→drew, put→put, read→read, take→took. / 一般过去时描述过去已完成的动作。本单元很多动词是不规则的：babysit→babysat、tell→told、draw→drew、put→put、read→read、take→took。",
     "zh": "一般过去时"
    },
    "steps": [
     {
-     "en": "Tom took care of his little sister and brother while Mom went out.",
-     "zh": "妈妈出门时，汤姆照顾弟弟和妹妹。"
+     "en": "Tom babysat his little sister and brother while Mom went out.",
+     "zh": "妈妈出门时，汤姆照看弟弟和妹妹。"
     },
     {
      "en": "Mom told them, \"Be good and listen to Tom.\"",
@@ -12980,8 +12980,8 @@
      "zh": "轮到我时，我把盒子递给工作人员。"
     },
     {
-     "en": "He asks me where I want to send it...",
-     "zh": "他问我寄到哪里……"
+     "en": "She asks me where I want to send it...",
+     "zh": "她问我寄到哪里……"
     },
     {
      "en": "...and weighs the box.",
@@ -12992,8 +12992,8 @@
      "zh": "我用妈妈的手机扫码付款。"
     },
     {
-     "en": "He gives me a receipt and a tracking number.",
-     "zh": "他给我回执和快递单号。"
+     "en": "She gives me a receipt and a tracking number.",
+     "zh": "她给我回执和快递单号。"
     }
    ],
    "vocab": {
@@ -13923,7 +13923,7 @@
      "zh": "她在柜台点了吃的和一杯饮料。"
     },
     {
-     "en": "The clerk put the food on her tray, and Jenny paid her.",
+     "en": "The clerk put the food on her tray, and Jenny paid him.",
      "zh": "店员把食物放到她的托盘上，珍妮付了钱。"
     },
     {
